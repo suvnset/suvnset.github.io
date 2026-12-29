@@ -1,146 +1,101 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Joshua Guico — software engineer, game developer, designer, and cultural production portfolio."
-    />
-    <title>Joshua Guico — Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Inter:wght@400;500;700;900&family=Noto+Sans+Tagalog&family=Space+Grotesk:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css?v=20260707-copy-polish" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Guico’s portfolio of software engineering, games, visual design, and cultural production." />
+    <meta name="theme-color" content="#171717" />
+    <title>Joshua Guico Portfolio</title>
+    <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css?v=20261225-studio" />
+    <script src="data.js?v=20261225-copy" defer></script>
+    <script src="script.js?v=20261225-studio" defer></script>
   </head>
+
   <body data-page="home">
     <a class="skip-link" href="#main">Skip to content</a>
-    <!-- fixed visual texture layers shared across pages. -->
-    <div class="grain" aria-hidden="true"></div>
-    <div class="vignette" aria-hidden="true"></div>
-    <div class="light-leak leak-one" aria-hidden="true"></div>
-    <div class="light-leak leak-two" aria-hidden="true"></div>
 
-    <!-- site identity and archive navigation. -->
-    <header class="site-header" data-reveal>
-      <a class="brand" href="index.html" aria-label="Joshua Guico home">
-        <span class="brand-mark baybayin" aria-hidden="true">ᜇ᜔ᜌᜓ</span>
-        <span>Joshua Guico</span>
-      </a>
-      <nav class="nav" aria-label="Primary navigation">
-        <a href="software.html" data-nav="software">SWE</a>
-        <a href="games.html" data-nav="game">Games</a>
-        <a href="design.html" data-nav="design">Design</a>
-        <a href="production.html" data-nav="production">Production</a>
-      </nav>
+    <header class="site-header" id="top">
+      <div class="site-header-inner section">
+        <a class="brand" href="index.html" aria-label="Guico home">Guico<span aria-hidden="true">.</span></a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html#featured">Work</a>
+          <a href="design.html">Design</a>
+          <a href="index.html#about">About</a>
+        </nav>
+        <a class="site-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </div>
     </header>
 
-    <main id="main">
-      <!-- first-screen introduction and mood frame. -->
-      <section class="hero terrace-hero" aria-labelledby="hero-title">
-        <div class="hero-copy" data-reveal>
-          <p class="eyebrow">Software Engineer · Game Developer · Designer · Cultural Producer</p>
-          <h1 id="hero-title">Joshua Guico</h1>
-          <p class="hero-subtitle">
-            I’m Joshua Guico, a M.S. Computer Science student at Cal State LA and a recent B.S. Computer Science (Games) graduate at the University of Southern California.
-            I enjoy developing games, building software, designing graphics, and producing cultural projects that explore the intersection of art and technology.
-          </p>
-          <div class="hero-actions">
-            <a class="button primary" href="#featured">View selected work</a>
-            <a class="button secondary" href="project.html?project=photo-diary">Start with Photo Diary</a>
+    <main id="main" tabindex="-1">
+      <section class="cover ink-spread" aria-labelledby="cover-heading">
+        <div class="section cover-stage">
+          <div class="cover-collage" aria-hidden="true">
+            <img class="cover-silhouettes" src="assets/editorial/sonder-pedestrians.webp" alt="" width="1536" height="1024" fetchpriority="high" decoding="async" />
+            <img class="cover-art" src="assets/editorial/cover-collage.webp" alt="" width="1774" height="887" decoding="async" />
           </div>
+          <h1 class="cover-title" id="cover-heading" aria-label="Portfolio">
+            <span class="cover-title-start" aria-hidden="true">po<span class="cover-letter-join">rtf</span>o</span><span class="cover-title-end" aria-hidden="true">lio.</span>
+          </h1>
         </div>
-
-        <aside class="hero-polaroid film-border-real" data-reveal aria-label="Portfolio mood frame">
-          <div class="film-edge top">
-            <span>400TX</span><span>01</span>
+        <div class="section cover-bottom">
+          <p>Hello World! I’m Guico! I'm a developer, designer, and a nerd at heart :)</p>
+          <div class="cover-actions">
+            <a class="cover-link" href="#featured">Selected work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="design.html#design-group-photography">Photography <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="terrace-card-image cover-photo-frame" style="--cover-position: 50% 34%;">
-            <img class="hero-cover-image" src="assets/site-covers/index.jpg" alt="Joshua standing by the USC Tommy Trojan statue in graduation regalia." loading="eager" decoding="async" />
-          </div>
-          <div class="film-edge bottom" aria-hidden="true">
-            <span>JSG</span><span>2026</span><span>MANUAL CODE</span>
-          </div>
-        </aside>
-      </section>
-
-      <!-- categories are rendered from data.js. -->
-      <section class="section category-portals" aria-labelledby="archive-title">
-        <div class="section-heading" data-reveal>
-          <p class="section-kicker">Choose an archive</p>
-          <h2 id="archive-title">Project rooms</h2>
-        </div>
-        <div class="portal-grid" data-render-categories data-reveal></div>
-      </section>
-
-      <!-- featured projects are rendered from script.js. -->
-      <section class="section" id="featured" aria-labelledby="featured-title">
-        <div class="section-heading" data-reveal>
-          <p class="section-kicker">Selected frames</p>
-          <h2 id="featured-title">Featured work</h2>
-          <p>
-            Each frame opens into a fuller case study: what I was trying to make,
-            what got hard, what I built, and what I took from it.
-          </p>
-        </div>
-        <div class="project-grid" data-render-projects="featured" data-limit="6" data-reveal></div>
-      </section>
-
-      <!-- secondary projects are rendered from the project data. -->
-      <section class="section reel-section" aria-labelledby="reel-title">
-        <div class="section-heading" data-reveal>
-          <p class="section-kicker">Also in the archive</p>
-          <h2 id="reel-title">Other project rooms</h2>
-          <p>
-            Smaller builds, class projects, prototypes, visual work, and production
-            pages.
-          </p>
-        </div>
-
-        <div class="film-strip-real draggable" tabindex="0" aria-label="Other projects carousel" data-reveal>
-          <div class="film-perfs top" aria-hidden="true"></div>
-          <div class="film-frames" data-render-reel></div>
-          <div class="film-perfs bottom" aria-hidden="true"></div>
         </div>
       </section>
 
+      <section class="featured ink-spread" id="featured" aria-labelledby="featured-title">
+        <div class="section">
+          <div class="section-heading">
+            <h2 id="featured-title">Selected work</h2>
+          </div>
+          <div class="feature-reader" data-render-featured></div>
+          <noscript><p><a class="text-link" href="software.html">Software</a> · <a class="text-link" href="games.html">Games</a> · <a class="text-link" href="design.html">Design</a> · <a class="text-link" href="production.html">Production</a></p></noscript>
+        </div>
+      </section>
 
-      <!-- contact links and final callout. -->
-      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-        <div data-reveal>
-          <p class="section-kicker">End credits</p>
-          <h2 id="contact-title">Let’s talk.</h2>
-          <p>I’m always glad to talk through software, games, production, design, or the strange overlap between all four!</p>
-          <div class="contact-links">
-            <a href="mailto:jshguico@gmail.com">Email</a>
-            <a href="https://github.com/suvnset">GitHub</a>
-            <a href="https://www.linkedin.com/in/joshuaguico">LinkedIn</a>
-            <a href="assets/resumes/Joshua_Guico_Games_Resume.pdf" target="_blank" rel="noopener">Game Development Resume</a>
-            <a href="assets/resumes/Joshua_Guico_SWE_Resume.pdf" target="_blank" rel="noopener">Software Engineering Resume</a>
+      <section class="work-index" id="work-index" aria-labelledby="archive-title">
+        <div class="section">
+          <div class="section-heading">
+            <h2 id="archive-title">Work index</h2>
+          </div>
+          <div class="work-lists" id="work-results" data-render-project-index></div>
+        </div>
+      </section>
+
+      <section class="about section" id="about" aria-labelledby="about-title">
+        <figure class="about-portrait">
+          <img src="assets/site-covers/index.jpg" alt="Guico standing near the Tommy Trojan statue in graduation regalia." width="1200" height="1800" loading="lazy" decoding="async" />
+          <figcaption>At USC after graduation</figcaption>
+        </figure>
+        <div class="about-copy">
+          <h2 id="about-title">About Me</h2>
+          <p>Hello, world! I’m Joshua Guico! I'm a developer, designer, and a nerd at heart :)</p>
+          <p>I’m currently pursuing a M.S. in Computer Science at Cal State LA after graduating from USC with a B.S. in Computer Science (Games). Along the way, I’ve programmed video games, built web apps, designed for esports, and helped bring Filipino cultural productions to the stage.</p>
+          <p></p>
+          <div class="resume-links">
+            <a class="button" href="assets/resumes/Joshua_Guico_SWE_Resume.pdf">Software resume (PDF) <span aria-hidden="true">↗</span></a>
+            <a class="button" href="assets/resumes/Joshua_Guico_Games_Resume.pdf">Games resume (PDF) <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- decorative footer marquee. -->
-    <footer class="site-footer">
-      <div class="footer-marquee infinite" aria-hidden="true">
-        <div class="marquee-track slow">
-          <div class="marquee-content">
-            <span>JOSHUA GUICO</span><span>ᜋᜑᜎᜄ</span><span>SOFTWARE</span><span>GAMES</span><span>DESIGN</span><span>PACN</span>
-          </div>
-          <div class="marquee-content">
-            <span>JOSHUA GUICO</span><span>ᜋᜑᜎᜄ</span><span>SOFTWARE</span><span>GAMES</span><span>DESIGN</span><span>PACN</span>
+    <footer class="site-footer" id="contact" aria-labelledby="contact-title">
+      <div class="section">
+        <div class="footer-main">
+          <h2 id="contact-title">Let’s chat!</h2>
+          <div class="contact-links">
+            <a href="mailto:jshguico@gmail.com">Email<span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/suvnset">GitHub<span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/joshuaguico">LinkedIn<span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
     </footer>
 
-    <!-- data loads before render logic. -->
-    <script src="data.js?v=20260708-project-update"></script>
-    <script src="script.js?v=20260708-project-update"></script>
   </body>
 </html>

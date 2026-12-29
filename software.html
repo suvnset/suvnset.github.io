@@ -1,35 +1,56 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Software Engineering — Joshua Guico</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Inter:wght@400;500;700;900&family=Noto+Sans+Tagalog&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=20260707-copy-polish" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Full-stack apps, accessible interfaces, and systems engineering by Guico." />
+    <meta name="theme-color" content="#171717" />
+    <title>Software Engineering — Guico</title>
+    <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css?v=20261225-studio" />
+    <script src="data.js?v=20261225-copy" defer></script>
+    <script src="script.js?v=20261225-studio" defer></script>
   </head>
   <body data-page="category" data-category="software">
     <a class="skip-link" href="#main">Skip to content</a>
-    <!-- fixed visual texture layers shared across pages. -->
-    <div class="grain" aria-hidden="true"></div><div class="vignette" aria-hidden="true"></div><div class="light-leak leak-one" aria-hidden="true"></div><div class="light-leak leak-two" aria-hidden="true"></div>
-    <!-- site identity and archive navigation. -->
-    <header class="site-header" data-reveal>
-      <a class="brand" href="index.html"><span class="brand-mark baybayin">ᜇ᜔ᜌᜓ</span><span>Joshua Guico</span></a>
-      <nav class="nav" aria-label="Primary navigation">
-        <a href="software.html" data-nav="software">SWE</a><a href="games.html" data-nav="game">Games</a><a href="design.html" data-nav="design">Design</a><a href="production.html" data-nav="production">Production</a>
-      </nav>
+    <header class="site-header" id="top">
+      <div class="site-header-inner section">
+        <a class="brand" href="index.html" aria-label="Guico home">Guico<span aria-hidden="true">.</span></a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html#featured">Work</a>
+          <a href="design.html">Design</a>
+          <a href="index.html#about">About</a>
+        </nav>
+        <a class="site-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </div>
     </header>
-    <main id="main">
-      <!-- archive hero is rendered from the current body category. -->
-      <section class="archive-hero section" data-render-category-hero data-reveal></section>
-      <!-- category projects are rendered from matching project data. -->
-      <section class="section">
-        <div class="section-heading" data-reveal><p class="section-kicker">Case studies</p><h2>Software project negatives</h2><p>Each frame opens a full page with what it is, process, takeaways, and build/demo links.</p></div>
-        <div class="project-grid" data-render-projects="category" data-reveal></div>
+    <main id="main" tabindex="-1">
+      <section class="archive-hero section" data-render-category-hero></section>
+      <div class="section archive-navigation" data-render-archive-nav></div>
+      <section class="section archive-collection" id="case-studies" aria-labelledby="archive-projects-title">
+        <div class="section-heading"><h2 id="archive-projects-title">Software case studies</h2></div>
+        <div class="project-grid" id="archive-projects" data-render-projects="category"></div>
       </section>
+      <noscript><div class="section"><p>Enable JavaScript to browse this collection.</p></div></noscript>
     </main>
-    <!-- data loads before render logic. -->
-    <script src="data.js?v=20260708-project-update"></script><script src="script.js?v=20260708-project-update"></script>
+    <footer class="site-footer" id="contact" aria-labelledby="contact-title">
+      <div class="section">
+        <div class="footer-main">
+          <h2 id="contact-title">Let’s talk.</h2>
+          <div class="contact-links">
+            <a href="mailto:jshguico@gmail.com">Email Guico <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/suvnset">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/joshuaguico">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="footer-end">
+          <a class="brand" href="index.html" aria-label="Guico home">Guico<span aria-hidden="true">.</span></a>
+          <nav class="footer-nav" aria-label="Footer">
+            <a href="index.html#work-index">Work index <span aria-hidden="true">↗</span></a>
+            <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+          </nav>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

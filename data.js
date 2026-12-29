@@ -1,95 +1,139 @@
 // stores all portfolio content used by the static renderers.
 window.PORTFOLIO_DATA = {
-  // defines the four archive rooms and their display metadata.
+  // Shared labels and cover artwork for the discipline archives.
   categories: {
     software: {
       label: "Software Engineering",
-      eyebrow: "SWE Archive",
-      intro:
-        "Full-stack apps, engine tools, systems programming, and technical projects with a product sense.",
-      coverImage: "assets/site-covers/software.jpeg",
-      coverAlt: "Software archive cover portrait with Joshua in a striped shirt and tie.",
-      coverPosition: "44% 42%",
-      baybayin: "ᜐᜒᜐ᜔ᜆᜒᜋ᜔",
-      pronunciation: "sis-tem"
+      shortLabel: "Software",
+      intro: "I like building software people can understand and use. Here you’ll find full-stack apps, accessible ordering flows, network systems, and simulations.",
+      coverImage: "assets/photo-diary/photo-diary-rebuild-map-wide.jpg",
+      coverAlt: "Photo Diary’s full-screen map with markers for saved entries.",
+      coverCaption: "Photo Diary · Full-stack application"
     },
     game: {
-      label: "Game Projects",
-      eyebrow: "Game Dev Archive",
-      intro:
-        "Gameplay systems, prototypes, QA leadership, playtesting, and experimental interactive work.",
-      coverImage: "assets/site-covers/games.jpg",
-      coverAlt: "Games archive cover portrait with Joshua holding a pikachu plush outdoors.",
-      coverPosition: "50% 58%",
-      baybayin: "ᜎᜎᜇ᜔",
-      pronunciation: "laro"
+      label: "Game Development",
+      shortLabel: "Games",
+      intro: "I build gameplay systems, lead playtests, and help teams get games over the finish line. This collection spans Unity projects and tabletop prototypes.",
+      coverImage: "assets/open-your-browser/oyb-cover-landscape.png",
+      coverAlt: "Open Your Browser artwork showing the fictional desktop and its paper collage details.",
+      coverCaption: "Open Your Browser · Open Alpha"
     },
     design: {
-      label: "Design + Photography",
-      eyebrow: "Visual Archive",
-      intro:
-        "Graphic design, photography, social graphics, posters, identity systems, and visual storytelling.",
-      coverImage: "assets/site-covers/design.jpg",
-      coverAlt: "Design archive cover photo of Joshua photographing deer in a wooded park.",
-      coverPosition: "58% 48%",
-      baybayin: "ᜎᜒᜃ᜔ᜑ",
-      pronunciation: "likha"
+      label: "Design & Photography",
+      shortLabel: "Design",
+      intro: "I make posters, photograph the moments between events, and turn trips and school years into photo spreads. This collection also includes motion and broadcast work for esports and campus events.",
+      coverImage: "assets/design-gallery/dream-ivory.jpg",
+      coverAlt: "Black-and-white tracklist poster with halftone portraits and scattered ink.",
+      coverFormat: "poster"
     },
     production: {
-      label: "Production + PACN",
-      eyebrow: "Cultural Production Archive",
-      intro:
-        "Shows, scripts, directing, event production, stage storytelling, and Pilipinx American Culture Night work.",
-      coverImage: "assets/site-covers/production.jpeg",
-      coverAlt: "Production archive cover portrait with Joshua wearing a barong in an arched hallway.",
-      coverPosition: "50% 44%",
-      baybayin: "ᜉᜋᜈ",
-      pronunciation: "pamana"
+      label: "Cultural Production",
+      shortLabel: "Production",
+      intro: "I’ve written, directed, and supported rehearsals for Pilipinx American Culture Events. These projects follow the work from the first script through show night.",
+      coverImage: "assets/pacn/pamana-show-cover.jpg",
+      coverAlt: "Performers on the Pamana stage under spotlights.",
+      coverCaption: "Pamana · Pilipinx American Culture Night",
+      coverPosition: "center 45%"
     }
   },
 
   // groups design items into jump-linked gallery sections.
   designGalleryGroups: [
     {
+      key: "posters-editorial",
+      label: "Posters & editorial",
+      intro: "I use type, paper textures, and photography to explore music, products, and places."
+    },
+    {
       key: "esports-motion",
       label: "Esports + motion graphics",
       intro:
-        "Broadcast overlays, match graphics, recruitment posts, stream motion, and esports event visuals."
+        "I make match graphics, recruitment posts, broadcast overlays, and motion screens for esports events."
     },
     {
       key: "semester-dumps",
-      label: "Semester / year dumps",
-      intro:
-        "Long collage spreads and recap posts that archive school years, friend groups, and personal milestones."
+      label: "Collage series",
+      intro: "I use film strips, paper, and photographs to tell longer stories about travel, school, and the people I spent them with."
     },
     {
       key: "photography",
       label: "Photography",
       intro:
-        "Portraits, landscapes, travel stills, and camera-first images with lighter design intervention."
+        "Portraits, landscapes, and travel photos where I let the camera do most of the work."
     },
     {
       key: "troy-philippines",
       label: "Troy Philippines + PACN",
       intro:
-        "Cultural org graphics, headshots, event visuals, and community production pieces."
+        "Graphics, headshots, and event visuals I made for cultural organizations and community productions."
+    }
+  ],
+
+  designCollageSeries: [
+    {
+      key: "japan",
+      label: "Japan",
+      intro: "I brought our Japan photos, ticket stubs, and hand-drawn marks together across three spreads."
     },
     {
-      key: "posters-editorial",
-      label: "Posters + random design",
-      intro:
-        "Music, product, editorial, travel, and experimental pieces that sit outside the bigger systems."
+      key: "graduation",
+      label: "Graduation",
+      intro: "I laid out my USC graduation photos in film strips, from campus portraits to the candid moments around them."
+    },
+    {
+      key: "junior-year",
+      label: "Junior year",
+      intro: "I put two semesters of everyday portraits, contact sheets, and notes into these spreads."
+    },
+    {
+      key: "sophomore-year",
+      label: "Sophomore year",
+      intro: "I used portraits, film negatives, and light leaks for this panoramic semester recap."
     }
   ],
 
   // feeds the rendered design gallery, including videos and source files.
   designGallery: [
     {
+      type: "image",
+      group: "semester-dumps",
+      series: "japan",
+      page: 1,
+      src: "assets/design-gallery/japan/spread-1.webp",
+      preview: "assets/design-gallery/japan/spread-1-preview.webp",
+      width: 5400,
+      height: 1350,
+      body: "A panorama with a portrait on stone steps, a bamboo grove with handwritten lettering, and cutout photos of friends."
+    },
+    {
+      type: "image",
+      group: "semester-dumps",
+      series: "japan",
+      page: 2,
+      src: "assets/design-gallery/japan/spread-2.webp",
+      preview: "assets/design-gallery/japan/spread-2-preview.webp",
+      width: 5400,
+      height: 1350,
+      body: "A scrapbook spread with group photographs, train tickets, red paper patterns, and a nighttime portrait in a film frame."
+    },
+    {
+      type: "image",
+      group: "semester-dumps",
+      series: "japan",
+      page: 3,
+      src: "assets/design-gallery/japan/spread-3.webp",
+      preview: "assets/design-gallery/japan/spread-3-preview.webp",
+      width: 5400,
+      height: 1350,
+      body: "A black-and-white spread with a film strip and a smiling portrait on a textured page beside empty white space."
+    },
+    {
       title: "Duo Starting Soon",
       type: "video",
       group: "esports-motion",
-      src: "assets/design-gallery/duo-starting-soon.mov",
-      mime: "video/quicktime",
+      src: "assets/design-gallery/duo-starting-soon.mp4",
+      poster: "assets/design-gallery/duo-starting-soon-poster.webp",
+      mime: "video/mp4",
       tag: "Motion package",
       body: "Animated stream screen for a paired broadcast package."
     },
@@ -97,8 +141,9 @@ window.PORTFOLIO_DATA = {
       title: "Duo Intermission",
       type: "video",
       group: "esports-motion",
-      src: "assets/design-gallery/duo-intermission.mov",
-      mime: "video/quicktime",
+      src: "assets/design-gallery/duo-intermission.mp4",
+      poster: "assets/design-gallery/duo-intermission-poster.webp",
+      mime: "video/mp4",
       tag: "Motion package",
       body: "Looping intermission screen built to sit between live segments."
     },
@@ -107,6 +152,7 @@ window.PORTFOLIO_DATA = {
       type: "video",
       group: "troy-philippines",
       src: "assets/design-gallery/p-gradfinal.mp4",
+      poster: "assets/design-gallery/p-gradfinal-poster.webp",
       mime: "video/mp4",
       tag: "Video",
       body: "Final motion piece for cultural production and community storytelling."
@@ -165,6 +211,8 @@ window.PORTFOLIO_DATA = {
       title: "Sophomore Year Collage",
       type: "image",
       group: "semester-dumps",
+      series: "sophomore-year",
+      page: 1,
       src: "assets/design-gallery/sophomore-collage.jpg",
       width: 1920,
       height: 240,
@@ -225,6 +273,8 @@ window.PORTFOLIO_DATA = {
       title: "Junior Semester Five",
       type: "image",
       group: "semester-dumps",
+      series: "junior-year",
+      page: 2,
       src: "assets/design-gallery/junior-semester-five.png",
       width: 2000,
       height: 500,
@@ -255,6 +305,8 @@ window.PORTFOLIO_DATA = {
       title: "Junior Semester Four",
       type: "image",
       group: "semester-dumps",
+      series: "junior-year",
+      page: 1,
       src: "assets/design-gallery/junior-semester-four.png",
       width: 2000,
       height: 500,
@@ -395,6 +447,8 @@ window.PORTFOLIO_DATA = {
       title: "USC Graduation Collage 1",
       type: "image",
       group: "semester-dumps",
+      series: "graduation",
+      page: 1,
       src: "assets/design-gallery/semester-seven-1.png",
       width: 2000,
       height: 500,
@@ -405,6 +459,8 @@ window.PORTFOLIO_DATA = {
       title: "USC Graduation Collage 2",
       type: "image",
       group: "semester-dumps",
+      series: "graduation",
+      page: 2,
       src: "assets/design-gallery/semester-seven-2.png",
       width: 2000,
       height: 500,
@@ -415,6 +471,8 @@ window.PORTFOLIO_DATA = {
       title: "USC Graduation Collage 3",
       type: "image",
       group: "semester-dumps",
+      series: "graduation",
+      page: 3,
       src: "assets/design-gallery/semester-seven-3.png",
       width: 2000,
       height: 500,
@@ -425,6 +483,282 @@ window.PORTFOLIO_DATA = {
 
   // powers project cards, category grids, and full case-study pages.
   projects: [
+    {
+      slug: "parcel-guard",
+      title: "Parcel Guard",
+      category: "software",
+      role: "Project & Integration Lead",
+      year: "Fall 2026",
+      type: "Robotics & Embedded Systems",
+      status: "Evaluated Webots prototype",
+      glyph: "ᜆᜈ᜔ᜇ",
+      color: "terrace",
+      coverImage: "assets/parcel-guard/delivery-demo.jpg",
+      coverAlt: "An open Parcel Guard lockbox beside the control panel, which shows the measured door and bolt positions.",
+      links: [
+        { label: "Watch the baseline demo", url: "#media" },
+        { label: "Team source and setup", url: "https://github.com/joejimenez-lab/parcel-guard-webots" },
+        { label: "Progress Report 2 and restart evidence", url: "https://github.com/joejimenez-lab/parcel-guard-webots/blob/main/docs/PROGRESS_REPORT_2.md" },
+        { label: "Read the evaluation report", url: "https://github.com/joejimenez-lab/parcel-guard-webots/blob/main/results/REPORT.md" },
+        { label: "See the owner workflow", url: "#gallery" }
+      ],
+      summary: "A Webots lockbox that checks whether a parcel is actually secured, with one-use access codes and a recovery flow when something goes wrong.",
+      what:
+        "Imagine a courier closing the box and leaving while the bolt is still stuck. That was the gap we wanted to tackle in CS 5650. Our team built a single-parcel lockbox in Webots R2025a that checks the parcel, door, and bolt before confirming a delivery. We later added owner-issued codes for repeat deliveries and a way to recover after suspected tampering.",
+      collaboration:
+        "I led planning and integration for our three-person team and coordinated the demo, presentation, and report. I set up the original repo and helped map the scenarios that had to work across the enclosure, controller, and control panel. Joe Jimenez led simulation modeling and scenario design. Brandon Lopez led the controller, interface, and automated testing. We had to agree on what “secured” meant before those pieces could tell the same story.",
+      goals: [
+        "Confirm that the parcel is present and the enclosure has actually closed and locked before declaring a completed delivery.",
+        "Keep local sensing and access decisions running when the simulated notification link goes down."
+      ],
+      constraints: [
+        "Our evaluation used a single parcel, generated Webots scenarios, and a simulated notification endpoint.",
+        "An interrupted access session can break the evidence of continuous custody, so the controller cancels pending delivery confirmation on restart."
+      ],
+      process: [
+        { title: "Define the success sequence", body: "We mapped access, parcel placement, closure, bolt engagement, and notification into steps we could observe. I used that sequence to line up the simulation, control panel, and walkthrough." },
+        { title: "Put the controller under stress", body: "A separate Webots Supervisor supplied the scenarios while the controller read simulated device feedback. We tried boundary placements, interrupted acknowledgments, failed motor movement, and unexpected activity during access." },
+        { title: "Make the box recoverable", body: "The first build used fixed demo PINs. We moved to owner-issued codes, persistent lockdown, restart tests, and an explicit recovery flow. The video shows the baseline build. The updated diagram and report show what changed." }
+      ],
+      technical: [
+        { eyebrow: "Sensing", title: "Decide from measured state", body: "A 5 × 5 distance-sensor grid estimates whether the parcel is present. The controller uses a 0.40 m entry threshold, a 0.43 m exit threshold, and three stable samples. It also checks door angle, bolt travel, acceleration, and the active access grant to distinguish delivery, collection, benign movement, and possible tampering." },
+        { eyebrow: "Access", title: "Give each delivery its own authorization", body: "A verified owner can issue or revoke expiring, one-use codes. The controller retracts the bolt before opening the door. After an incident, it revokes outstanding codes and ends active sessions. Clearing lockdown requires fresh owner verification and measured closure and locking." },
+        { eyebrow: "Recovery", title: "Queue alerts locally", body: "The controller keeps unacknowledged events in a local outbox and retries when the simulated link returns. The receiver deduplicates by session and event ID. A checksum and atomic replacement protect the local checkpoint. In the follow-up, the receiver wrote each receipt to SQLite before acknowledging it, so it could recognize a retry after both controllers restarted." },
+        { eyebrow: "Evaluation", title: "Separate stimuli from decisions", body: "The Supervisor knows the scripted scene and expected result. The controller only sees device readings and requests. We froze thresholds and used separate development and evaluation seeds to make the trials repeatable." }
+      ],
+      solutions: [
+        "We delivered a runnable Webots world, local control panel, scripted evaluation suite, and recorded walkthrough.",
+        "Our evaluation covered 10 scenario groups and 28 assertions. In a separate dual-restart trial, one alert was stored and the sender cleared its queue after a dropped acknowledgment."
+      ],
+      metrics: [
+        { value: "50 / 50", label: "Parcel-presence decisions in the baseline suite" },
+        { value: "100 / 100", label: "Normal motor cycles in the baseline suite" },
+        { value: "100 / 100", label: "Queued alerts received once across 10 simulated outages" },
+        { value: "1.00", label: "Macro F1 across 60 simulated classification sequences" }
+      ],
+      media: {
+        trailers: [
+          {
+            src: "assets/parcel-guard/final-demonstration.mp4",
+            poster: "assets/parcel-guard/delivery-demo.jpg",
+            title: "Baseline Webots walkthrough",
+            eyebrow: "Recorded team demonstration",
+            body: "Silent video with on-screen captions. It shows the original fixed-code workflow, the connected control panel, and recovery tests.",
+            transcript: [
+              "The courier requests access. The bolt retracts first, then the door opens. A parcel moves into the box. Delivery is recorded when the door sensor confirms closure and the bolt sensor confirms locking.",
+              "A reused courier code is rejected. The owner opens the box, collects the parcel, and closes it. The panel confirms an empty, secured enclosure.",
+              "With the alert link offline, impacts queue locally. Restoring the link drains the queue, and dropped acknowledgments trigger retries without duplicate receipts in the running endpoint.",
+              "A blocked bolt leaves the box unsecured even after the door closes. Releasing the obstruction lets the bolt reach its target, clearing the fault and restoring secured status."
+            ]
+          }
+        ]
+      },
+      takeaways: [
+        "I learned to make “secured” something the whole system could verify. A closed door alone wasn’t enough when the bolt could still be stuck.",
+        "Our classification score came from scripted simulations. A physical build would need calibrated sensors, wear testing, and a separate security assessment."
+      ],
+      gallery: [
+        {
+          image: "assets/parcel-guard/owner-workflow.png",
+          alt: "Workflow diagram showing owner verification, issuing a delivery code, courier access, measured securing, tamper lockdown, and owner recovery.",
+          eyebrow: "Progress Report 2",
+          title: "From delivery authorization to incident recovery",
+          body: "The revised workflow gives the owner control over each delivery. See Access under How It Works for the text walkthrough.",
+          fit: "contain"
+        },
+        {
+          image: "assets/parcel-guard/lockbox-overview.jpg",
+          alt: "Closed Parcel Guard lockbox model with a keypad, handle, and status light in Webots.",
+          eyebrow: "Simulation model",
+          title: "Door, bolt, keypad, and status light",
+          body: "The enclosure gives the controller measurable joints and sensors to work with throughout the delivery and retrieval sequences."
+        }
+      ],
+      launchNote: "The walkthrough shows our baseline build. The versioned release includes the owner-managed workflow, Webots simulation, report, slides, and evaluation results.",
+      cardNote: "Python · Webots · state machines · fault recovery"
+    },
+    {
+      slug: "deer-population-monitoring",
+      title: "Deer Population Monitoring",
+      category: "software",
+      role: "Deer Behavior & Drone Sensing Developer",
+      year: "Fall 2026",
+      type: "Robotics & Computer Vision",
+      status: "Webots survey prototype with offline experiments",
+      glyph: "ᜋᜈ᜔ᜌᜒᜇ᜔",
+      color: "forest",
+      coverImage: "assets/deer-population-monitoring/drone-survey.jpg",
+      coverAlt: "A drone camera looks across several simulated deer on Catalina Island terrain.",
+      links: [
+        { label: "Team source and Webots setup", url: "https://github.com/Martinez474/DeerPopulationMonitoring" },
+        { label: "Recognition and recording changes", url: "https://github.com/Martinez474/DeerPopulationMonitoring/commit/e50c10818d9b209044d0243f565c667897c64855" },
+        { label: "Thermal implementation", url: "https://github.com/Martinez474/DeerPopulationMonitoring/commit/6e301df778e6ed8c61b521d512af1a7d545bf517" },
+        { label: "Watch the paired survey replay", url: "#media" },
+        { label: "Inspect RGB and thermal stills", url: "#screens" }
+      ],
+      summary: "A simulated Catalina Island deer survey that compares camera recognition, RGB detection, and thermal candidates, then explores how repeat sightings affect counts.",
+      what:
+        "A drone can spot the same deer twice, miss one under cover, or pick up warm ground that looks like an animal. We built a repeatable Webots survey to explore those problems. I started with moving deer and a recognition-based camera, then added a simulated thermal view and detector. Later, I looked at whether we could link sightings across passes without losing or double-counting animals.",
+      collaboration:
+        "I built the deer behavior states, recognition and recording code for the manual drone tracker, and the thermal scene and candidate detector. My teammates handled the Catalina terrain, waypoint patrol and forest, trained model artifacts, RGB YOLO integration, and a separate Adafruit IO dashboard prototype. Working in the same world let us compare the sensing approaches. The dashboard used mock counts, and our tracking experiments ran offline.",
+      goals: [
+        "Build a repeatable survey scene with controllable flight, moving deer, and evidence a teammate can inspect after a run.",
+        "Compare label-based recognition, RGB detections, and thermal candidates while keeping their different assumptions visible."
+      ],
+      constraints: [
+        "The thermal image is synthesized from simulated surfaces and illustrative temperatures. Occlusion and warm terrain still affect detection.",
+        "A frame count measures what the camera sees in that moment. An island-wide estimate would also need animal identity, survey coverage, and independent validation."
+      ],
+      process: [
+        { title: "Get an observable baseline", body: "I gave the deer idle, graze, alert, and walk states. The drone filtered Webots recognition objects by deer label and saved images with the count, position, and heading." },
+        { title: "Build a thermal path", body: "I added a thermal renderer and a detector for warm regions. A teammate integrated RGB YOLO so we could compare it with a method that works from camera pixels. In a follow-up branch, I explored how the ground retains heat after sunset." },
+        { title: "Test what happens between passes", body: "For the offline experiments, we projected detections into the scene using depth and camera pose, then tried linking sightings across gaps. We compared the resulting tracks with recognition IDs afterward so those IDs could serve as a reference." }
+      ],
+      technical: [
+        { eyebrow: "Simulation", title: "Terrain, behavior, and flight", body: "The team turned Catalina elevation data into Webots terrain. I gave each deer state its own movement and transitions. At startup, the operator can choose a waypoint patrol or fly the survey drone manually with camera controls." },
+        { eyebrow: "Capture", title: "Record what the camera saw", body: "The recorder saves JPEGs, flight telemetry in CSV, and a latest-detection JSON snapshot. Webots recognition returns labels, image bounds, and camera-relative positions. The integrated RGB mode also runs YOLO on camera pixels." },
+        { eyebrow: "Thermal sensing", title: "Render surfaces, then look for local heat", body: "I used depth to select the first visible surface, segmentation to synthesize deer pixels, and material rules to approximate ground, shrub, fur, and sky temperatures. The detector groups pixels warmer than their local background, filters wide regions and edges, and marks candidates in the frame." },
+        { eyebrow: "Offline tracking", title: "Link sightings conservatively", body: "Each captured frame includes synchronized RGB, thermal data, depth, camera pose, and time. Offline linking uses depth-projected positions and elapsed time. It leaves close alternatives unresolved and flags tentative links across longer gaps for review." }
+      ],
+      solutions: [
+        "We integrated a runnable survey world with manual RGB and thermal views, moving deer, and recorded camera and flight data.",
+        "On a separate 75-frame simulated route, the long-gap linker proposed seven joins and reduced provisional tracks from 25 to 18. The reference system saw nine distinct deer, and three IDs still split across tracks."
+      ],
+      metrics: [
+        { value: "75 frames", label: "Separate simulated route used for the long-gap check" },
+        { value: "25 → 18", label: "Provisional tracks before and after tentative linking" },
+        { value: "9 deer", label: "Distinct Webots recognition IDs visible for comparison" }
+      ],
+      media: {
+        trailers: [
+          {
+            src: "assets/deer-population-monitoring/survey-replay.mp4",
+            poster: "assets/deer-population-monitoring/survey-replay.jpg",
+            title: "RGB and thermal survey replay",
+            eyebrow: "75 saved simulation frames",
+            body: "Silent replay assembled from the offline capture set. Each pair shows the same viewpoint and simulation time in both sensors.",
+            transcript: [
+              "The video advances through 75 saved survey samples. The left view shows visible-light terrain and deer silhouettes. The right view maps the simulated apparent surface temperatures to a purple-to-yellow scale.",
+              "The drone samples different viewpoints, so the camera position changes between passes. Warm patches in the thermal panel can come from animals or the environment. The replay shows the input frames used to compare detections and test links between sightings."
+            ]
+          }
+        ]
+      },
+      screensTitle: "One survey frame in two sensors",
+      screens: [
+        {
+          image: "assets/deer-population-monitoring/rgb-frame.jpg",
+          alt: "A daylight RGB capture of a sloping simulated survey area on Catalina Island.",
+          eyebrow: "Held-out route · Frame 22",
+          title: "Visible-light capture",
+          body: "This saved RGB frame provides scene context for reviewing a candidate. The offline capture also saves depth, time, and camera pose for this viewpoint.",
+          fit: "contain"
+        },
+        {
+          image: "assets/deer-population-monitoring/thermal-frame.jpg",
+          alt: "The same simulated hillside in false-color thermal bands, with several small warm regions.",
+          eyebrow: "Held-out route · Frame 22",
+          title: "Simulated thermal capture",
+          body: "The same viewpoint rendered at 384 × 216 for the offline experiment. The false-color scale maps approximately 18 °C to 42 °C in this frame.",
+          fit: "contain"
+        }
+      ],
+      gallery: [
+        {
+          image: "assets/deer-population-monitoring/herd-detection.jpg",
+          alt: "Drone camera frame showing several simulated deer spread across the terrain.",
+          eyebrow: "Recognition baseline",
+          title: "Early survey frame",
+          body: "The first tracker paired camera-visible deer counts with saved frames and flight telemetry."
+        },
+        {
+          image: "assets/deer-population-monitoring/catalina-height-map.png",
+          alt: "Color-coded Catalina Island elevation map used to prepare the simulation terrain.",
+          eyebrow: "World building",
+          title: "Catalina elevation map",
+          body: "Elevation data gave the team a consistent landscape for testing camera angles and survey passes.",
+          fit: "contain"
+        }
+      ],
+      takeaways: [
+        "The 72-frame follow-up taught me to look past the track count. Provisional tracks fell from 20 to 17, but tracks that combined several reference IDs rose from two to four.",
+        "Next, I’d want independently reviewed identity references and survey coverage, then field observations to calibrate the thermal model."
+      ],
+      launchNote: "The team repo includes the Webots world and setup instructions. My two commit links show the recognition and thermal work. The paired captures come from the later offline study.",
+      cardNote: "Python · Webots · computer vision · sensor data"
+    },
+    {
+      slug: "accessible-food-customization",
+      title: "Picknic",
+      category: "software",
+      role: "Project Lead & Starter Implementation",
+      year: "Fall 2026",
+      type: "Accessible Interaction Design",
+      status: "Team research project with a working portfolio demo",
+      demoLink: "food-demo.html",
+      glyph: "ᜃᜁᜈ᜔",
+      color: "clay",
+      coverImage: "assets/accessible-food-customization/cover.webp",
+      coverAlt: "Sample restaurant order screen with burger customization on the left and an itemized order on the right.",
+      links: [
+        { label: "Try the sample ordering flow", url: "food-demo.html" },
+        { label: "Team starter repository", url: "https://github.com/suvnset/accessible-food-customization" },
+        { label: "See the prototype screens", url: "#screens" }
+      ],
+      summary: "Picknic makes meal changes easier to understand, with a sample ordering flow for prices, ingredient information, and replacement approval.",
+      what:
+        "If I can swap a side at the counter, I want to know whether I can do the same in the app. A notes box leaves everyone guessing about what the kitchen can actually prepare. Our class project followed that gap from choosing a meal to reviewing the kitchen ticket, especially when ingredient information is incomplete.",
+      collaboration:
+        "I led 404 Group Not Found with Camrynne Paul, Matthew Moc, Michael Asante, and Miguel Gallardo Garibay. I drafted the role and interface plan, set up the HTML shell and starter repo, and split the work across discovery, menu rules, customization, dietary feedback, and checkout. We agreed on shared records early so, for example, an ingredient warning could carry through to order review.",
+      goals: [
+        "Make allowed changes, unavailable choices, price differences, and missing ingredient information visible before confirmation.",
+        "Give kitchen staff a structured record and give customers an explicit choice when a replacement changes their order."
+      ],
+      constraints: [
+        "The class scope centered on research and an ordering prototype. The portfolio demo uses sample restaurants and browser state, with no payment, delivery, or merchant integration.",
+        "A known dietary match and incomplete ingredient information need distinct messages. Ingredient notes alone cannot establish cross-contact conditions."
+      ],
+      process: [
+        { title: "Frame the breakdown", body: "We planned to compare restaurant menus with delivery listings and drafted questions for customers and food-service workers. We wanted to know which choices disappeared and how staff received requests." },
+        { title: "Agree on the handoffs", body: "I scaffolded the app and gave each feature a starting file and a scenario to check. We agreed on records for restaurant capabilities, menu options, dietary needs, line items, and replacement requests." },
+        { title: "Make the design testable", body: "The portfolio demo uses a fictional burger order. You can see how known ingredients, missing information, and unavailable choices differ, then approve or decline a simulated staff replacement." }
+      ],
+      technical: [
+        { eyebrow: "Menu data", title: "Represent what the restaurant allows", body: "The demo stores choices against a sample menu item. A native radio group handles the required side, and the unavailable option is labeled. I calculate prices in integer cents from the base item and selected side." },
+        { eyebrow: "Accessibility", title: "Explain the two kinds of uncertainty", body: "When someone selects the dairy preference, the demo checks it against the listed ingredients. The sauce can still have missing information when that preference is off. Visible labels, keyboard controls, and a polite status region carry the feedback through the order." },
+        { eyebrow: "State", title: "Keep each line item independent", body: "Each added item gets its own line ID. Editing keeps that ID, and review recalculates the total from the current lines. Two burgers can therefore have different changes and prices." },
+        { eyebrow: "Handoff", title: "Change the ticket after explicit approval", body: "The sample ticket stores a proposed replacement against one line ID. Approval changes that side and recalculates the line and total. Declining keeps the original choice and records the decision." }
+      ],
+      solutions: [
+        "Our team repo records the roles, interface contracts, and starter checks. I built the separate portfolio demo to make the customization and kitchen handoff tangible.",
+        "You can add two versions of the same burger, see the ingredient warning, and compare the ticket before and after approving a replacement."
+      ],
+      takeaways: [
+        "I started out thinking about how to expose more choices. Working through the kitchen handoff made me pay attention to what the customer had actually agreed to when a replacement came up.",
+        "For another round, I’d put the same order in front of customers and restaurant staff. I’d watch for whether they notice missing information, catch the price change, and understand what declining does."
+      ],
+      screensTitle: "From item choices to kitchen ticket",
+      screens: [
+        {
+          image: "assets/accessible-food-customization/customize.webp",
+          alt: "Sample item screen showing a required side, a price for a side swap, and an unavailable choice.",
+          eyebrow: "Portfolio demo",
+          title: "Choose an allowed modification",
+          body: "The controls show the default side, an allowed upgrade, and an unavailable side before the customer adds the item.",
+          fit: "contain"
+        },
+        {
+          image: "assets/accessible-food-customization/ticket.webp",
+          alt: "Sample kitchen ticket showing line items and buttons to approve or decline a proposed side replacement.",
+          eyebrow: "Portfolio demo",
+          title: "Review a replacement before it applies",
+          body: "The proposed change identifies the affected item and the price difference. The original choice stays visible while approval is pending.",
+          fit: "contain"
+        }
+      ],
+      launchNote: "Try choosing a side, adding two versions of the burger, and asking the sample kitchen for a replacement. The team repo documents our original scope and division of work.",
+      cardNote: "Semantic HTML · JavaScript · accessible interaction design"
+    },
     {
       slug: "photo-diary",
       title: "Photo Diary",
@@ -443,16 +777,17 @@ window.PORTFOLIO_DATA = {
         { label: "Technical flow", url: "#technical" }
       ],
       summary:
-        "A refreshed social photo diary that lets users pin memories to real locations, browse them through map or list views, and control who can see each post.",
+        "A social photo diary that connects memories to places, with map and list views and controls for who can see each entry.",
       what:
-        "Photo Diary, branded as PHOTO DIARY xForever, began as a collaborative CSCI 201 Java Servlet app for saving photo entries to real places. The current rebuild turns that class-project foundation into a runnable Maven/Tomcat/MySQL portfolio app with Docker Compose, seeded sample memories, login and guest states, friend visibility, likes, image uploads, and Leaflet/OpenStreetMap exploration.",
+        "Photo Diary, originally branded PHOTO DIARY xForever, started as a collaborative CSCI 201 Java Servlet app. I wanted the rebuild to make the map feel like a useful way back into a memory. The current version runs with Maven, Tomcat, and MySQL in Docker Compose and includes sample posts, guest and login states, friend visibility, likes, uploads, and Leaflet maps.",
+      collaboration: "I worked on the original group app with a front-end focus. For the portfolio rebuild, I carried the concept into a responsive interface and connected the local setup, seed data, and visibility states into a runnable demo.",
       goals: [
         "Preserve the original memory-map concept while making the app feel like a finished product instead of a bare class submission.",
         "Seed the experience with real project memories so list, map, entry, and creation views immediately show what the app is for.",
         "Make the technical stack presentable and runnable with Docker, Tomcat, MySQL, Java servlets, and a cleaner responsive front end."
       ],
       constraints: [
-        "The original app already had useful CRUD and auth behavior, but the interface needed a clearer product story and stronger visual hierarchy.",
+        "The original app already handled data entry and authentication. I wanted the interface to make the map and its privacy controls easier to find.",
         "Seed accounts and guest mode had to expose privacy differences without asking viewers to manually create test data first.",
         "Map, list, upload, entry-detail, likes, filters, friends, and visibility rules all had to stay readable across desktop and responsive layouts."
       ],
@@ -460,25 +795,23 @@ window.PORTFOLIO_DATA = {
         {
           title: "Reframe the original app",
           body:
-            "Kept the CSCI 201 foundation, then clarified the experience around one product promise: save memories to places and choose who gets to revisit them."
+            "I kept the CSCI 201 foundation and narrowed the experience around a simple choice. Save a memory to a place, then decide who can revisit it."
         },
         {
           title: "Build a runnable refresh",
           body:
-            "Wrapped the Java Servlet, Tomcat, and MySQL stack in Docker Compose so the app can boot with schema, seed users, and sample posts already in place."
+            "I wrapped the Java Servlet, Tomcat, and MySQL stack in Docker Compose so the app can start with its schema, seed users, and sample posts already in place."
         },
         {
           title: "Evolve the interface system",
           body:
-            "Rebuilt the front end around a persistent brand header, clear map/list/create navigation, responsive forms, richer post cards, and full-screen map exploration."
+            "I rebuilt the front end around a persistent header, map, list, and create views, with responsive forms and richer post cards. The full-screen map gives the saved places room to breathe."
         }
       ],
       solutions: [
-        "Docker Compose now runs the Maven-built WAR on Tomcat with a MySQL container that loads schema and seed data automatically.",
-        "Leaflet.js and OpenStreetMap power a spatial diary with color-coded pins for personal, friend-visible, and public posts.",
-        "The chronological list adds search, audience filters, metadata, likes, and richer seeded entries so the app no longer opens on empty states.",
-        "The create and entry-detail views bring image upload, captions, coordinates, privacy, likes, friend actions, and navigation into a cleaner product shell.",
-        "Guest users can browse public memories while registered users can create, like, edit, delete, and build friend relationships."
+        "I put the Maven-built WAR on Tomcat with MySQL in Docker Compose. The database loads its schema and sample data at startup.",
+        "The map uses Leaflet and OpenStreetMap, with different pins for personal, friend-visible, and public posts. The list adds search, audience filters, and likes.",
+        "Guests can browse public memories. Registered users can create, edit, delete, and like entries or build friend relationships."
       ],
       technicalTitle: "Refresh architecture",
       technical: [
@@ -595,9 +928,8 @@ window.PORTFOLIO_DATA = {
         }
       ],
       takeaways: [
-        "A familiar CRUD app becomes more memorable when the organizing metaphor is place, not just a feed.",
-        "A class project reads as much stronger portfolio work when it launches with seed data, demo users, and visible state differences.",
-        "The biggest product jump came from moving beyond isolated forms into a complete loop: log in, browse, search, open, create, and return."
+        "The map gave me a clearer way to organize the experience. A place can bring someone back to a memory they might never find in a long feed.",
+        "The biggest change was connecting the whole loop. With seeded accounts and posts, a visitor can log in, browse a place, open an entry, and create one without setting up their own data."
       ],
       gallery: [
         {
@@ -645,7 +977,7 @@ window.PORTFOLIO_DATA = {
           alt: "Updated map overview with visible entries across Los Angeles.",
           eyebrow: "After",
           title: "Map as the main archive",
-          body: "The spatial view now carries the project premise: memories are not just posts, they are places.",
+          body: "The map puts each memory back in the place it happened.",
           fit: "contain"
         },
         {
@@ -674,7 +1006,7 @@ window.PORTFOLIO_DATA = {
         }
       ],
       launchNote:
-        "The refreshed app now runs locally as a Dockerized Maven/Tomcat/MySQL build from the Photo-Diary project folder. Add a public demo or repository link here when one is ready to share.",
+        "The refreshed app runs locally with Maven, Tomcat, MySQL, and Docker Compose. The screenshots show the map, entry view, and creation flow with sample data.",
       cardNote: "Java · MySQL · Leaflet · Docker"
     },
     {
@@ -695,9 +1027,10 @@ window.PORTFOLIO_DATA = {
         { label: "Development status", url: "#launch" }
       ],
       summary:
-        "An in-progress analytics dashboard for game teams, tracking projects, players, sessions, and gameplay events so playtests are easier to read.",
+        "An analytics platform in development for game teams that want to understand what happened across playtest sessions.",
       what:
-        "PlaytestIQ is my current full-stack project for making playtest data easier to collect and interpret. The build has a Next.js and React front end, a Prisma/Postgres data model, Dockerized local database setup, and the first telemetry schema for projects, players, sessions, and events. The direction is practical: help a team see where players struggle, what they repeat, how sessions unfold, and what deserves the next test.",
+        "After enough playtests, I started thinking about the questions that are hard to answer from scattered notes. Where did a player get stuck? What did they try again? PlaytestIQ is my attempt to make that evidence easier to collect and read. I’ve built the Next.js and React foundation, a Prisma and PostgreSQL data model, and a Docker setup for local development.",
+      collaboration: "I scoped the product, set up the web app and local database, and modeled projects, players, sessions, and events. I started with the data contract so the dashboard and ingestion API can build on the same structure.",
       goals: [
         "Build a practical analytics tool for game teams running playtests, prototypes, and usability sessions.",
         "Start with the data contract before making the dashboard pretty: projects, API keys, players, sessions, events, and flexible event properties.",
@@ -706,7 +1039,7 @@ window.PORTFOLIO_DATA = {
         "Keep the early MVP honest: send events, store them, query them, and make the results readable."
       ],
       constraints: [
-        "The public-facing product UI is not final yet, so the portfolio entry needs to frame the project as active development rather than a finished launch.",
+        "The public product UI is still in development. The current build focuses on the data model and app foundation.",
         "Playtest data needs enough structure to be queryable while staying flexible for different game genres, engines, and event payloads.",
         "The schema has to separate projects, players, sessions, and events so multiple games can be tracked without mixing analytics contexts.",
         "Local development needs a repeatable database setup before deeper dashboard and ingestion work can be trusted.",
@@ -716,27 +1049,27 @@ window.PORTFOLIO_DATA = {
         {
           title: "Scope the analytics MVP",
           body:
-            "Started from the core question a playtesting tool needs to answer: what happened in a session, who experienced it, and which project should own that evidence."
+            "I started with three questions. What happened, who experienced it, and which game project does the session belong to?"
         },
         {
           title: "Set up the web foundation",
           body:
-            "Created the Next.js, React, and TypeScript scaffold that can later hold project setup, ingestion endpoints, dashboards, and account flows."
+            "I created the Next.js, React, and TypeScript scaffold for project setup, ingestion endpoints, dashboards, and account flows as the product grows."
         },
         {
           title: "Design the telemetry schema",
           body:
-            "Modeled projects with API keys, player identity, sessions with durations, and flexible JSON event properties for gameplay-specific telemetry."
+            "I modeled projects with API keys, players, sessions with durations, and events with flexible JSON properties for game-specific data."
         },
         {
           title: "Add local persistence",
           body:
-            "Defined a Docker Compose Postgres service and Prisma configuration so development can happen against a real relational database."
+            "I added PostgreSQL to Docker Compose and configured Prisma so I could work against a repeatable local database."
         },
         {
           title: "Prepare the dashboard layer",
           body:
-            "Added charting and UI-oriented dependencies so the next stage can translate event rows into usable session, funnel, and behavior views."
+            "I added charting and UI dependencies for future session, funnel, and behavior views. The public product is still in development."
         }
       ],
       technicalTitle: "Technical build",
@@ -745,53 +1078,47 @@ window.PORTFOLIO_DATA = {
           eyebrow: "Frontend",
           title: "Next.js + React app shell",
           body:
-            "The project starts from a TypeScript Next.js app, giving the product a path toward server-rendered pages, API routes, dashboard views, and deployable web flows."
+            "I started with a TypeScript Next.js app and React components. The same foundation can support server-rendered pages, API routes, and dashboard views as the product grows."
         },
         {
           eyebrow: "Database",
           title: "Prisma + PostgreSQL",
           body:
-            "Prisma defines the analytics model while PostgreSQL provides the relational store for projects, players, sessions, and event logs."
+            "I used Prisma to model projects, players, sessions, and event logs in PostgreSQL. Docker Compose keeps the local database setup repeatable."
         },
         {
           eyebrow: "Instrumentation",
           title: "Project-scoped API keys",
           body:
-            "Each tracked game project owns an API key, which sets up a clean boundary for event ingestion and dashboard filtering."
+            "Each game project owns an API key. That gives ingestion and dashboard filtering a clear project boundary."
         },
         {
           eyebrow: "Identity",
           title: "External players + sessions",
           body:
-            "Player and session records use external identifiers so games can report analytics using their own runtime IDs while PlaytestIQ keeps project-level uniqueness."
+            "Players and sessions can keep the IDs a game already uses. PlaytestIQ keeps those external identifiers unique within each project."
         },
         {
           eyebrow: "Events",
           title: "Flexible gameplay telemetry",
           body:
-            "Events store a name, timestamp, related player/session, and JSON properties, leaving room for genre-specific signals like deaths, retries, choices, locations, or economy actions."
+            "Events store a name, timestamp, player and session relationships, and JSON properties. That leaves room for signals such as deaths, retries, locations, and economy actions."
         },
         {
           eyebrow: "Visualization",
           title: "Dashboard-ready chart stack",
           body:
-            "Recharts is included as the visualization layer for session summaries, event counts, behavior trends, and playtest reports."
+            "I included Recharts for session summaries, event counts, and behavior trends. The public product is still in development."
         }
       ],
       solutions: [
-        "Separated project, player, session, and event concepts early so the data layer can scale into a multi-project analytics product.",
-        "Used project-scoped API keys as the ingestion boundary between instrumented games and the PlaytestIQ dashboard.",
-        "Modeled external player and session IDs with project-level uniqueness to avoid collisions across games.",
-        "Stored event properties as JSON so the MVP can capture flexible gameplay payloads without requiring a new database column for every design question.",
-        "Planned event-name and timestamp indexing so common analytics queries have a clear performance path.",
-        "Kept local Postgres in Docker Compose to make the development database repeatable before dashboard features depend on it."
+        "I modeled projects, players, sessions, and events with project-level uniqueness for external IDs. Each project has its own API key.",
+        "I stored event properties as JSON so different games can report different signals. I also planned indexes for event names and timestamps to support common queries.",
+        "Docker Compose runs the local PostgreSQL database while the rest of the product is in development."
       ],
       takeaways: [
-        "A useful analytics product starts with the event contract, not the chart.",
-        "Playtesting tools sit between game development and product thinking: the data only matters if it helps a team make a better next decision.",
-        "Flexible telemetry is powerful, but it needs project/session/player structure or it becomes a pile of disconnected facts.",
-        "Showing the project while it is in development makes the architecture visible before the interface is finished.",
-        "The next important milestone is turning the schema into an end-to-end loop: send events, store them, query them, and explain them clearly."
+        "I learned to start with the event contract. Flexible JSON helps games report different things, but each event still needs a clear project, player, and session.",
+        "My next milestone is the full loop from sending an event to storing, querying, and explaining it in the dashboard."
       ],
       gallery: [
         {
@@ -804,7 +1131,7 @@ window.PORTFOLIO_DATA = {
         }
       ],
       launchNote:
-        "PlaytestIQ is still in active development. The repository currently shows the product foundation: Next.js and React, Prisma/Postgres, Dockerized local database setup, and an analytics schema for game playtest telemetry. The public dashboard UI and live product links can be added once the MVP is further along.",
+        "PlaytestIQ is still in development. The repo contains the Next.js and React foundation, Prisma and PostgreSQL model, and Docker setup. My next step is connecting the event flow to the dashboard.",
       cardNote: "Next.js · Prisma · Postgres · Recharts"
     },
     {
@@ -826,9 +1153,10 @@ window.PORTFOLIO_DATA = {
         { label: "Course code kept private", url: "#launch" }
       ],
       summary:
-        "A CSCI 353 networking lab that built a small routed application network in C++, using UTM for the Linux development environment and FileZilla to move code, logs, and test records through the class setup.",
+        "A C++ networking lab with multiple routed nodes, link-state updates, reliable transfer, and a command replay of the protocol behavior.",
       what:
-        "This lab was a systems-heavy computer networks project built around multiple C++ node processes running on localhost. Each node started from a config file, opened a TCP listening socket, connected to configured neighbors, exchanged SAYHELLO handshakes, flooded LSUPDATE messages, maintained a live adjacency graph, computed forwarding tables with BFS, and routed UCASTAPP packets across the network. On top of that routed layer, the lab added UDT-style application messages, reliable data transfer with acknowledgements and retransmission, traceroute-style TTL probing, and an echo application. I developed and tested the project inside a UTM-hosted Ubuntu/Linux class environment so the compiler, socket behavior, threading model, and script transcripts matched the grader setup. FileZilla became the bridge between macOS and the VM: source files, lab data, logs, and run transcripts moved without breaking the course directory structure.",
+        "For CSCI 353, I built a small routed application network from separate C++ processes on localhost. Each node read a config, listened on TCP, connected to neighbors, exchanged SAYHELLO messages, flooded LSUPDATEs, and used BFS to build forwarding tables. I then layered UCASTAPP routing, UDT-style messages, acknowledgments and retransmission, TTL probes, and an echo app on top. I worked in a UTM-hosted Ubuntu environment to match the course setup.",
+      collaboration: "I implemented the routing and reliable-transfer behavior in C++ and ran the nodes as separate localhost processes. I saved command transcripts so I could trace what happened at each hop and reproduce the protocol behavior.",
       goals: [
         "Build a multi-node network program where each process can act as both a TCP server and a TCP client.",
         "Track active neighbors, disconnected nodes, and topology changes without letting stale graph state pollute routing decisions.",
@@ -845,12 +1173,12 @@ window.PORTFOLIO_DATA = {
         "Reliable transfer had to behave correctly even when ACKs were delayed or lost, which meant retransmission could not duplicate final messages."
       ],
       process: [
-        { title: "Set up the class VM", body: "Used UTM to run the Linux environment expected by the course, keeping the compiler, Makefile behavior, and shell scripts close to the grading setup." },
-        { title: "Move files with FileZilla", body: "Used FileZilla to transfer source files, config data, and output scripts between macOS and the VM while preserving the lab folder structure." },
-        { title: "Compile and smoke test", body: "Built the targets with the Makefile, g++, C++11, pthreads, and localhost socket definitions before testing full network behavior." },
-        { title: "Bring up the topology", body: "Ran separate node processes on ports like :12000, :12002, and :12004 to verify neighbor discovery, link-state updates, and netgraph output." },
-        { title: "Layer the protocols", body: "Built from TCP sockets into 353NET messages, UCASTAPP routing, UDT payloads, reliable transfer, traceroute probes, and echo application behavior." },
-        { title: "Capture evidence", body: "Recorded script transcripts showing commands, logs, timeouts, ACKs, forwarding output, and successful delivery across direct and multi-hop routes." }
+        { title: "Set up the class VM", body: "I used UTM to run the Linux environment the course expected, keeping the compiler, Makefile behavior, and shell scripts close to the grading setup." },
+        { title: "Move files with FileZilla", body: "I used FileZilla to move source files, configs, and output scripts between macOS and the VM while keeping the lab folder structure intact." },
+        { title: "Compile and smoke test", body: "I built the targets with g++, C++11, and pthreads, then checked the localhost socket setup before bringing up the full network." },
+        { title: "Bring up the topology", body: "I ran separate nodes on ports such as 12000, 12002, and 12004 to check neighbor discovery, link-state updates, and netgraph output." },
+        { title: "Layer the protocols", body: "I built up from TCP sockets to 353NET messages, UCASTAPP routing, UDT payloads, reliable transfer, traceroute probes, and the echo app." },
+        { title: "Capture evidence", body: "I recorded commands, logs, timeouts, ACKs, and forwarding output so I could follow delivery across direct and multi-hop routes." }
       ],
       technicalTitle: "Technical build",
       technical: [
@@ -958,17 +1286,13 @@ window.PORTFOLIO_DATA = {
         ]
       },
       solutions: [
-        "Separated connection responsibilities across accept/connect behavior, per-connection reader and writer loops, and cleanup work so live sockets could be reasoned about independently.",
-        "Cached message IDs during link-state flooding so repeated LSUPDATE packets did not cause duplicate work or runaway propagation.",
-        "Pruned unreachable adjacency entries before printing netgraph output or computing forwarding tables, which kept routing based on the current partition.",
-        "Used explicit command output as a debugging interface: neighbors for direct links, netgraph for topology, forwarding for routes, and traceroute for hop-by-hop reachability.",
-        "Built reliable delivery on top of the routed message layer by pairing data frames with sequence-aware ACKs and timeout retries.",
-        "Used the UTM and FileZilla loop as infrastructure, not busywork: edit locally, transfer intentionally, compile in Linux, run scripts, collect records, repeat."
+        "I separated connection handling into accept and connect behavior, per-connection readers and writers, and cleanup. I cached message IDs to prevent repeated link-state floods.",
+        "The node prunes unreachable entries before computing BFS forwarding routes. Commands including netgraph, forwarding, and traceroute expose what the network knows.",
+        "I added sequence-aware acknowledgments and timeout retries for reliable delivery. The saved transcripts show the edit, compile, run, and inspect cycle in the Linux VM."
       ],
       takeaways: [
-        "Networking projects reward boring precision: one bad content length, stale route, or missing lock can make a distributed system look haunted.",
-        "Good debugging tools are part of the product. The command surface made invisible graph and routing state visible enough to reason about.",
-        "Reliable delivery is easier to trust when every timeout, ACK, sequence number, and retransmission can be seen in a transcript."
+        "A stale route or a missing lock can make a network behave in ways that are hard to explain. I relied on the command output to see what each node actually knew.",
+        "The saved transcripts helped me follow timeouts, acknowledgments, sequence numbers, and retransmissions across hops."
       ],
       gallery: [
         {
@@ -980,7 +1304,7 @@ window.PORTFOLIO_DATA = {
         }
       ],
       launchNote:
-        "The terminal demo above uses sanitized replay output so the routing behavior is understandable without publishing USC CSCI 353 assignment source. The source is intentionally not linked because the course files prohibit public distribution.",
+        "The terminal replay uses sanitized output from the lab. I’ve kept the course source private under the CSCI 353 distribution rules.",
       cardNote: "C++ · TCP sockets · UTM · FileZilla"
     },
     {
@@ -1002,9 +1326,10 @@ window.PORTFOLIO_DATA = {
         { label: "QA records", url: "#screens" }
       ],
       summary:
-        "A year-long USC Games Advanced Game Project where I led QA for a nearly 80-person team, built the project’s Discord bug bot, and helped engineering keep the Steam release stable.",
+        "I led QA for a nearly 80-person USC Games team, built its Discord bug bot, and helped the team prepare its Steam release.",
       what:
-        "Glorgo’s Microplastics Mine is a Y2K-flavored incremental resource management game about overseeing an alien mining operation, hiring expendable miners, upgrading production, and surviving the strange plasticbeasts living below the quarry. My role was Quality Assurance (QA) Lead: I managed the QA process, kept bug reporting actionable, took notes during bi-weekly faculty reviews, presented with the team at the USC Games Expo 2026, and worked directly with engineering and usability to turn player friction into fixes.",
+        "Glorgo’s Microplastics Mine is a Y2K-flavored incremental game about running an alien mining operation and surviving the plasticbeasts below the quarry. As QA lead, I organized testing and bug reports, took notes during biweekly faculty reviews, and presented with the team at USC Games Expo 2026. I worked with engineering and usability to turn player friction into fixes.",
+      collaboration: "I led weekly QA and built the Discord-to-Sheets bug bot. I worked with the usability lead on playmetrics and the engineering lead on root causes and fixes. I also logged faculty feedback and helped retest resolved issues so the team could see what was ready to move forward.",
       goals: [
         "Keep a year-long AGP capstone build stable and playable across weekly tasks, milestone reviews, and public milestones.",
         "Lead a small QA crew so bugs, repro steps, assets, and fix statuses stayed current instead of disappearing into chat history.",
@@ -1022,32 +1347,21 @@ window.PORTFOLIO_DATA = {
         "The game had to remain stable enough for milestone reviews, Steam release preparation, and USC Games Expo presentation."
       ],
       process: [
-        { title: "Set the QA rhythm", body: "Defined the build intake, smoke testing, regression testing, focus testing, bug reporting, and greenlight loop with engineering." },
-        { title: "Lead weekly QA work", body: "Assigned and tracked QA tasks, helped crew members log clear issues, and kept the bug sheet updated as fixes landed." },
-        { title: "Build the Discord bot", body: "Developed a Python bot in a virtual environment, hosted it on Google Cloud, and connected it to Google Sheets through Apps Script." },
-        { title: "Partner with leads", body: "Worked with the usability lead on playmetrics and the engineering lead on bug fixing, root causes, and implementation help." },
-        { title: "Track review notes", body: "Recorded bi-weekly feedback from USC Games faculty and visiting professionals so critiques could become follow-up tasks." },
-        { title: "Validate fixes", body: "Retested resolved issues, watched for regressions, and helped decide when builds were stable enough to move forward." }
+        { title: "Set the QA rhythm", body: "I worked with engineering to define how builds moved through intake, smoke tests, regression tests, focused testing, bug reporting, and greenlight review." },
+        { title: "Lead weekly QA work", body: "I assigned weekly QA tasks, helped crew members write clear reports, and kept the bug sheet current as fixes landed." },
+        { title: "Build the Discord bot", body: "I built a Python bot in a virtual environment, hosted it on Google Cloud, and connected it to Google Sheets through Apps Script." },
+        { title: "Partner with leads", body: "I compared playmetrics with the usability lead and worked with engineering on reproducing bugs, finding causes, and helping with fixes." },
+        { title: "Track review notes", body: "I recorded feedback from USC Games faculty and visiting professionals so critiques could become follow-up tasks." },
+        { title: "Validate fixes", body: "I retested fixes, watched for regressions, and helped decide when a build was stable enough to move forward." }
       ],
       solutions: [
-        "Replaced the original Google Form-only process with Discord commands so bug reporting happened where the team was already communicating.",
-        "Used !bug to log new issues, !bugfix to mark fixes, and !buglist to surface outstanding work without forcing people to open a separate tracker.",
-        "Connected Discord, Google Sheets, and Apps Script so the bug list stayed searchable while still allowing extra metadata to be added later.",
-        "Made QA a stronger engineering partner by reproducing bugs, attaching assets, finding root causes, and personally fixing a meaningful share of weekly issues.",
-        "Captured faculty and industry review notes so feedback from USC Games reviews could become prioritized production tasks.",
-        "Maintained the tracker as production memory: what broke, who saw it, what evidence existed, and when it was fixed."
+        "I replaced the Google Form-only reporting flow with Discord commands. !bug logs an issue, !bugfix marks a fix, and !buglist shows outstanding work.",
+        "The Python bot connects Discord to Google Sheets through Apps Script, so the team could search the tracker and add metadata.",
+        "I reproduced issues, attached evidence, helped find and fix causes, and captured faculty and industry feedback for follow-up tasks."
       ],
       media: {
         title: "Trailer + development media",
         trailers: [
-          {
-            title: "Official USC Games Expo 2026 trailer",
-            eyebrow: "Official trailer",
-            src: "assets/glorgo/glorgo-official-trailer.mp4",
-            poster: "assets/glorgo/gmm-cover-landscape.jpg",
-            body:
-              "The public trailer shows the shipped Steam build's resource loop, alien workers, cave escalation, and Y2K management-game personality."
-          },
           {
             title: "Early development clip",
             eyebrow: "Development clip",
@@ -1055,6 +1369,14 @@ window.PORTFOLIO_DATA = {
             poster: "assets/glorgo/gmm-cover.jpg",
             body:
               "A short development clip showing the core gameplay functionality."
+          },
+          {
+            title: "Official USC Games Expo 2026 trailer",
+            eyebrow: "Official trailer",
+            src: "assets/glorgo/glorgo-official-trailer.mp4",
+            poster: "assets/glorgo/gmm-cover-landscape.jpg",
+            body:
+              "The public trailer shows the shipped Steam build's resource loop, alien workers, cave escalation, and Y2K management-game personality."
           }
         ]
       },
@@ -1127,12 +1449,8 @@ window.PORTFOLIO_DATA = {
         }
       ],
       takeaways: [
-        "QA leadership is systems design: the reporting process matters as much as the bugs themselves.",
-        "Reducing friction changed team behavior. Once reporting lived in Discord, more people actually logged issues.",
-        "The strongest QA work sits between player empathy, engineering literacy, and production communication.",
-        "Fixing bugs myself made reports sharper because I understood what information engineering needed to move quickly.",
-        "A good QA tool meets the team where they already work instead of asking everyone to adopt another tab.",
-        "Bug data becomes more useful when it connects to shipped outcomes: stability, clarity, release confidence, and public presentation."
+        "The Discord bot made it easier for teammates to log issues where they already talked. Keeping reports and fix statuses visible helped the QA crew follow through.",
+        "Working on fixes myself made my reports sharper. I had a better sense of what engineering needed to reproduce a bug and move on it quickly."
       ],
       gallery: [
         {
@@ -1177,7 +1495,7 @@ window.PORTFOLIO_DATA = {
         }
       ],
       launchNote:
-        "Released on Steam as a USC Games Advanced Game Project and shown publicly at the annual USC Games Expo 2026. The strongest part of my contribution was making QA faster, clearer, and more useful to the people building the game.",
+        "The team released Glorgo’s Microplastics Mine on Steam and presented it at USC Games Expo 2026. The media includes the release trailer and examples of the QA workflow I helped run.",
       cardNote: "QA lead · Discord bot · Steam release"
     },
     {
@@ -1195,12 +1513,13 @@ window.PORTFOLIO_DATA = {
       links: [
         { label: "Watch trailer", url: "#media" },
         { label: "View systems", url: "#technical" },
-        { label: "Selected media", url: "#screens" }
+        { label: "Selected media", url: "#gallery" }
       ],
       summary:
-        "A Unity narrative management game about an evil wizard forced into morale counseling, built around timed days, dialogue choices, potion shortcuts, XP, and branching endings.",
+        "A Unity narrative management game where an evil wizard counsels defeated minions through dialogue, potions, and branching outcomes.",
       what:
-        "Neuromancer is an Open Alpha cohort game where the player is an evil wizard whose defeated minions need morale counseling before they will keep fighting. The core loop sends a client into the wizard’s office, asks the player to read their profile and dialogue cues, choose between book-based therapy responses or potion-making, then feeds the outcome into XP, morale, day progression, and ending state. My programming work focused on cohort-scale Unity production: planning modular systems, helping the team stay coordinated, and tying together presentation flows like the main menu, main game, settings, credits, and scene navigation.",
+        "In Neuromancer, the player is an evil wizard whose defeated minions need morale counseling before they’ll fight again. Each day asks you to read a client’s profile, choose a book-based response or make a potion, and live with the outcome as it feeds into XP, morale, and endings. I worked on the Unity programming side, especially modular planning and the scene flows that brought everyone’s features together.",
+      collaboration: "I worked with the Open Alpha programming cohort on feature planning and pull request coordination. I helped connect the main menu, game, settings, credits, and back navigation, and tracked the UI, dialogue, audio, and ending work that had to meet in the main scene.",
       goals: [
         "Turn a funny premise into a readable management loop: intake, diagnosis, response, result, and day-end summary.",
         "Keep the Unity architecture modular enough for a large student cohort to build UI, dialogue, audio, potions, XP, and endings in parallel.",
@@ -1216,12 +1535,12 @@ window.PORTFOLIO_DATA = {
         "The end-of-semester crunch pass had to prioritize scene integration, feature completion, bug fixing, and presentable trailer footage."
       ],
       process: [
-        { title: "Set up the cohort process", body: "Helped document development setup, Unity version expectations, branch usage, task demos, and pull request review flow for programmers and mentors." },
-        { title: "Plan modular systems", body: "Mapped the programming surface around save/settings, main menu, pause, dialogue, audio, NPC prefabs, UI interactions, potion-making, XP, and endings." },
-        { title: "Tie scenes together", body: "Worked on connecting the main menu, main game, settings, credits, and escape/back navigation so the project felt like one playable build." },
-        { title: "Coordinate integration", body: "Tracked crunch tasks for merging the potion UI, therapy book, dialogue scene, main scene, assets, sound, fonts, and ending logic." },
-        { title: "Support feature teams", body: "Turned design requirements into programming tasks for spawning, day sequencing, profile cards, recurring characters, potion combinations, and end-of-day summaries." },
-        { title: "Polish for presentation", body: "Used trailer footage, final art, cutscene stills, and task demos to document the game’s playable loop and finished visual direction." }
+        { title: "Set up the cohort process", body: "I helped document the Unity version, branch conventions, task demos, and pull request review process so programmers and mentors could work from the same setup." },
+        { title: "Plan modular systems", body: "I mapped the systems we needed to connect, from saves and settings to dialogue, potions, XP, and endings." },
+        { title: "Tie scenes together", body: "I helped connect the main menu, game, settings, credits, and back navigation. The player needed a consistent way through those scenes." },
+        { title: "Coordinate integration", body: "During the final integration push, I tracked the potion UI, therapy book, dialogue, scene assets, audio, and ending logic that still needed to come together." },
+        { title: "Support feature teams", body: "I broke design requirements into programming tasks for client spawning, day sequencing, profile cards, potion combinations, and end-of-day summaries." },
+        { title: "Polish for presentation", body: "We used task demos, trailer footage, final art, and cutscene stills to show how the playable loop came together." }
       ],
       technicalTitle: "System design",
       technical: [
@@ -1270,17 +1589,12 @@ window.PORTFOLIO_DATA = {
         ]
       },
       solutions: [
-        "Framed the game loop around clear state transitions: client enters, player reads cues, chooses a therapy or potion response, outcome updates XP/morale, and the day advances.",
-        "Separated recurring character moments from the timed generic-client loop so important story scenes could teach mechanics without fighting the timer.",
-        "Documented programming setup and contribution steps so newer Unity programmers had a safer path from onboarding to pull request.",
-        "Converted design needs into implementation tasks for profile cards, sequencing, UI integration, potion rules, cutscenes, sound, and end-of-day results.",
-        "Prioritized scene and UI integration late in production so separate feature work could become one coherent build."
+        "We connected client intake, therapy and potion choices, XP, morale, and day progression into the main loop. Recurring characters could interrupt the generic timed flow for story moments.",
+        "I documented setup and contribution steps, broke design needs into programming tasks, and helped prioritize scene and UI integration near the end of production."
       ],
       takeaways: [
-        "On cohort projects, programming leadership is partly code and partly making the next contributor’s path less confusing.",
-        "Narrative management games need very visible state: the player has to understand why a response helped, failed, or changed the ending path.",
-        "Feature work becomes much easier to merge when the project has shared expectations for branches, task demos, and pull request notes.",
-        "A strong single-screen interface can carry a lot of game systems if interaction zones, feedback, and timing are planned early."
+        "I learned how much a cohort depends on shared setup and review habits. Clear branch expectations, task demos, and PR notes made integration easier for the next person.",
+        "The main scene had to carry dialogue, potions, and progression together. Planning the interaction areas and feedback early helped us keep that flow readable."
       ],
       gallery: [
         {
@@ -1314,7 +1628,7 @@ window.PORTFOLIO_DATA = {
         }
       ],
       launchNote:
-        "Built as an Open Alpha Fall 2025 cohort project. The trailer and selected art above document the playable presentation build and the programming systems I helped plan, integrate, and ship.",
+        "We built Neuromancer in the Open Alpha Fall 2025 cohort. The trailer and art show the playable build, including the scenes and systems I helped integrate.",
       cardNote: "Unity · gameplay programming · narrative systems"
     },
     {
@@ -1335,9 +1649,10 @@ window.PORTFOLIO_DATA = {
         { label: "Animation set", url: "#animations" }
       ],
       summary:
-        "A 2D action survival game about Scylax, a ruthless exorcist fighting waves of demons with a scythe that doubles as a melee weapon and projectile.",
+        "A 2D action survival game where Scylax throws and swings a scythe through demon waves, switching to a sword while it’s away.",
       what:
-        "Scythe of Sidereal is a CTIN 489 game built around fast wave combat, supernatural atmosphere, and a weapon system that keeps the player moving. Players fight through escalating cursed spaces, use a scythe that can swing or be thrown, rely on a faster fallback sword while the scythe is away, and work toward a beam attack unlocked through kills.",
+        "For this CTIN 489 game, we wanted combat that kept the player moving. Scylax can swing or throw the scythe, use a faster sword while it’s away, and unlock a beam attack through kills. Each throw gives the player a decision to make in the middle of a wave.",
+      collaboration: "I worked on a two-person Unity team, contributing player animation and the scythe, sword, and beam combat loop. I helped turn our audio direction into implementation notes for our Berklee collaborators and used playtest feedback to prioritize polish.",
       goals: [
         "Keep players cautious, mobile, and on their toes against enemies and the environment.",
         "Make combat simple to learn but versatile enough to reward mastery.",
@@ -1351,17 +1666,19 @@ window.PORTFOLIO_DATA = {
         "Playtest data showed strong combat enjoyment but weaker visual clarity, aiming controls, and sprite consistency."
       ],
       process: [
-        { title: "Define the combat fantasy", body: "Centered the game on Scylax, an exorcist chasing godhood through haunted waves, so mechanics could reinforce relentlessness and danger." },
-        { title: "Build the weapon loop", body: "Implemented a scythe that swings in a wide arc, can be thrown as a projectile, and creates a temporary sword state while it is away from the player." },
-        { title: "Respond to playtests", body: "Used player data and observation to prioritize health regeneration, clearer visual/audio cues, stronger impact feedback, and easier-to-read interactions." },
-        { title: "Finish the release candidate", body: "Brought the project from main menu to ending with cutscenes, narrative context, audio integration, and a downloadable itch.io build." }
+        { title: "Define the combat fantasy", body: "We started with Scylax, an exorcist fighting through haunted waves in pursuit of godhood. We wanted the combat to feel relentless and a little dangerous." },
+        { title: "Build the weapon loop", body: "I helped implement the scythe’s wide swing and throw. While it’s away, the player can switch to a faster sword." },
+        { title: "Respond to playtests", body: "Watching people play helped us prioritize health regeneration, clearer cues, stronger impact feedback, and interactions that were easier to read." },
+        { title: "Finish the release candidate", body: "We brought the release candidate from menu to ending, including cutscenes, narrative context, and audio. The downloadable build is on itch.io." }
       ],
       solutions: [
-        "Created player animation states for idle, running, rolling, and floating so the character had readable motion across combat and traversal.",
-        "Implemented weapon affordances around the scythe, fallback sword, and beam so the player keeps agency even when their main weapon is thrown.",
-        "Used playtest findings from 16 respondents: gameplay enjoyment averaged 4.15/5, combat enjoyment 4.00/5, and enemy-defeat capability 4.29/5.",
-        "Translated weaker signals around aiming controls, graphics consistency, visual cues, and enemy feedback into the final refinement plan.",
-        "Coordinated audio direction for eerie exploration, more intense combat, scythe swings, throws, damage, dash, doors, UI, and cutscene moments."
+        "I worked on idle, run, roll, and float animation states and the scythe, fallback sword, and beam combat loop.",
+        "Across 16 playtest responses, gameplay enjoyment averaged 4.15/5, combat enjoyment 4.00/5, and enemy-defeat capability 4.29/5.",
+        "We used the weaker feedback on aiming, visual cues, and enemy response to plan the final polish. I also helped coordinate audio direction for combat and exploration."
+      ],
+      technical: [
+        { eyebrow: "Combat", title: "One weapon with several states", body: "The scythe moves between a wide melee swing and a thrown projectile. While it is away, the player gets a faster fallback sword. Kills progress the beam attack, giving the wave loop another tactical option." },
+        { eyebrow: "Animation", title: "Readable character and weapon states", body: "Idle, run, roll, and float animations give the player separate silhouettes for movement and combat. The release candidate pairs those states with action-specific audio and impact cues." }
       ],
       media: {
         trailer: {
@@ -1375,34 +1692,37 @@ window.PORTFOLIO_DATA = {
         animations: [
           {
             title: "Idle",
-            src: "assets/scythe-idle.gif",
+            src: "assets/scythe-idle.mp4",
+            poster: "assets/scythe-idle-still.webp",
             alt: "Pixel animation of Scylax idling with the scythe.",
             body: "Base stance used to establish the character silhouette and weapon read."
           },
           {
             title: "Run",
-            src: "assets/scythe-run.gif",
+            src: "assets/scythe-run.mp4",
+            poster: "assets/scythe-run-still.webp",
             alt: "Pixel animation of Scylax running with cloak and scythe motion.",
             body: "Forward motion state for keeping combat mobile and readable."
           },
           {
             title: "Roll",
-            src: "assets/scythe-roll.gif",
+            src: "assets/scythe-roll.mp4",
+            poster: "assets/scythe-roll-still.webp",
             alt: "Pixel animation of Scylax rolling.",
             body: "Evasive state for wave survival and repositioning."
           },
           {
             title: "Float",
-            src: "assets/scythe-float.gif",
+            src: "assets/scythe-float.mp4",
+            poster: "assets/scythe-float-still.webp",
             alt: "Pixel animation of Scylax floating.",
             body: "Atmospheric motion state that leans into the supernatural fantasy."
           }
         ]
       },
       takeaways: [
-        "Combat only works when feedback matches the feature set: audio, hit response, screen feedback, and visual clarity determine whether attacks feel powerful.",
-        "Playtests with people outside the immediate dev circle reveal where controls and readability fail faster than internal testing does.",
-        "The project became playable from start to end, but it also taught the practical lesson of setting realistic scope before production debt becomes the design."
+        "Watching people play made the gaps in combat feedback easier to spot. We prioritized clearer cues, impact feedback, and health regeneration.",
+        "With two people on the team, I learned to keep a close eye on scope. We had to cut or prioritize some of our original progression and boss ideas to finish the release candidate."
       ],
       gallery: [
         {
@@ -1427,15 +1747,17 @@ window.PORTFOLIO_DATA = {
           body: "The title screen documents the release candidate wrapper from main menu onward."
         },
         {
-          image: "assets/scythe-run.gif",
+          image: "assets/scythe-run-still.webp",
+          motion: "assets/scythe-run.mp4",
           alt: "Scylax run animation from Scythe of Sidereal.",
           eyebrow: "Animation",
           title: "Run cycle in motion",
-          body: "The GIF shows the character motion behind the movement readability.",
+          body: "The run-cycle clip shows the character motion behind the movement readability.",
           fit: "contain"
         },
         {
-          image: "assets/scythe-roll.gif",
+          image: "assets/scythe-roll-still.webp",
+          motion: "assets/scythe-roll.mp4",
           alt: "Scylax roll animation from Scythe of Sidereal.",
           eyebrow: "Animation",
           title: "Evasive roll state",
@@ -1444,7 +1766,7 @@ window.PORTFOLIO_DATA = {
         }
       ],
       launchNote:
-        "The current build is available on itch.io. The trailer and animation studies above document the release candidate and the character work behind the final gameplay feel.",
+        "The release candidate is available on itch.io. The trailer and animation clips show the character movement and combat states in play.",
       cardNote: "Unity · game development · combat · playtesting"
     },
     {
@@ -1465,9 +1787,10 @@ window.PORTFOLIO_DATA = {
         { label: "Process", url: "#process" }
       ],
       summary:
-        "A cozy pixel-art mystery RPG built in Unity for TAC 382, with NPC investigation, day/night progression, explorable interiors, dialogue variants, and accusation-based endings.",
+        "A solo Unity mystery RPG set in a pixel-art town, with changing dialogue, day and night cycles, and an accusation at the end.",
       what:
-        "Cafe Noir is a top-down pixel mystery game about exploring a small town, talking to townspeople, gathering suspicion across multiple days, and eventually accusing the murderer. I built it as an individual Unity project with tile-based movement, keyboard and virtual joystick controls, NPC dialogue that changes by day/night state, interior and exterior door transitions, day and night presentation, audio crossfades, settings menus, and win/lose cutscene flow.",
+        "I built Cafe Noir as an individual TAC 382 project. You explore a small town, talk to its residents, and gather clues over several days before accusing a suspect. I built the tile movement, keyboard and virtual joystick controls, door transitions, time-based dialogue, audio crossfades, menus, and win and lose cutscenes.",
+      collaboration: "This was an individual build. I handled the Unity implementation, from moving through the town and checking nearby doors or NPCs to carrying the player’s accusation into the ending.",
       goals: [
         "Make a cozy mystery game that feels approachable at first but slowly turns suspicious as the day/night cycle progresses.",
         "Build a playable top-down town with a cafe anchor, interior spaces, NPCs, doors, and readable pixel UI.",
@@ -1482,32 +1805,32 @@ window.PORTFOLIO_DATA = {
         "Scene transitions needed to preserve player position, camera bounds, audio state, and interior/exterior context.",
         "The visual style depended on pixel-art readability, so UI, movement, interaction prompts, and time state had to stay clear.",
         "The culprit-version framework had to be documented clearly even while the final build locked to one mystery route.",
-        "The portfolio page had to use available build screenshots and system boards because the class build does not yet have a full gameplay capture set."
+        "The available screenshots and system boards document the class build. I haven’t recorded a full gameplay capture."
       ],
       process: [
         {
           title: "Build the town loop",
-          body: "Created the main scene around a walkable pixel town, cafe exterior, and building entrances that could move the player between outdoor and indoor spaces."
+          body: "I built a walkable pixel-art town around the cafe, with doors that take the player between outdoor and indoor spaces."
         },
         {
           title: "Write stateful dialogue",
-          body: "Organized NPC dialogue assets by mystery version and time state so conversations could change across Day, Night 1, Night 2, Night 3, win, and lose outcomes."
+          body: "I organized NPC dialogue by mystery version, time of day, and outcome so conversations could change as the investigation progressed."
         },
         {
           title: "Implement movement + interaction",
-          body: "Built tile-based player movement, obstacle checks, animation updates, interaction detection, and an interact button layer for nearby NPCs or doors."
+          body: "I added tile movement, obstacle checks, animation updates, and interaction detection for nearby doors and NPCs."
         },
         {
           title: "Add time pressure",
-          body: "Used day/night state, clock UI, lighting overlays, night triggers, and next-day prompts to make the investigation feel paced instead of static."
+          body: "The clock, lighting overlays, night triggers, and next-day prompts give the investigation a pace. Music crossfades help the town change with it."
         },
         {
           title: "Connect endings",
-          body: "Added accusation flow that resolves the selected suspect into jail or escape cutscenes depending on whether the player chose correctly."
+          body: "I connected the selected suspect to the accusation flow, which leads to a jail or escape cutscene depending on the outcome."
         },
         {
           title: "Polish the shell",
-          body: "Built main menu, settings, pause, audio volume, SFX volume, quality controls, screen fades, and music crossfades for a finished class-project wrapper."
+          body: "I finished the menu, settings, pause, volume and quality controls, screen fades, and music transitions around the main game."
         }
       ],
       technicalTitle: "Feature map",
@@ -1573,20 +1896,13 @@ window.PORTFOLIO_DATA = {
         }
       ],
       solutions: [
-        "Used a central GameManager and GlobalGameState to coordinate current day, night state, murderer selection, accusation resolution, and scene transitions.",
-        "Separated dialogue into versioned assets so NPC lines could be swapped by culprit version and time state without rewriting the dialogue manager.",
-        "Built door scripts around spawn points, camera bounds, fade transitions, SFX, and music switching so interiors felt connected rather than separate throwaway rooms.",
-        "Supported both keyboard and virtual joystick input in the player controller, which made the game easier to test and present across different control expectations.",
-        "Added music crossfades for main menu, overworld day, overworld night, and interior spaces to help the mood shift as the investigation progresses.",
-        "Created menu and settings controllers for start, how-to, settings, pause, audio, and quality flows so the game had a complete class-final presentation shell."
+        "I used GameManager and GlobalGameState to coordinate the day, night, murderer selection, accusation, and scene transitions.",
+        "I separated dialogue assets by mystery version and time state, then connected door scripts to spawn points, camera bounds, fades, sound effects, and music.",
+        "The player can use keyboard or virtual joystick controls. I added music crossfades and menus for start, how-to, pause, audio, and quality settings."
       ],
       takeaways: [
-        "Mystery games are mostly state management: the hard part is keeping clues, suspects, days, and outcomes understandable.",
-        "Dialogue organization matters early. Once NPCs have different lines by version and time of day, naming and folder structure become part of the design.",
-        "Small quality-of-life systems like fades, audio crossfades, settings, and interaction prompts make a class project feel far more complete.",
-        "The current media set works because it combines actual screenshots with system boards that explain the build behavior behind still images.",
-        "Building solo made scope control just as important as code. Every feature had to earn its place in the final loop.",
-        "Cafe Noir helped connect systems programming, UI flow, and narrative design inside one playable Unity project."
+        "Keeping dialogue organized early paid off once each NPC had lines for different days, nights, and outcomes.",
+        "Working solo made scope part of the programming work. The fades, audio transitions, settings, and interaction prompts all had to fit around the investigation loop I could finish."
       ],
       gallery: [
         {
@@ -1606,7 +1922,7 @@ window.PORTFOLIO_DATA = {
         }
       ],
       launchNote:
-        "Built as an individual TAC 382 Unity final project. The feature map above combines current screenshots with system boards that document exploration, dialogue, day/night state, transitions, menus, and accusation endings.",
+        "I built Cafe Noir as an individual TAC 382 Unity final. The screenshots and system boards show the town, dialogue, time changes, transitions, menus, and endings.",
       cardNote: "Unity · game development · mystery RPG"
     },
     {
@@ -1627,9 +1943,10 @@ window.PORTFOLIO_DATA = {
         { label: "Selected media", url: "#screens" }
       ],
       summary:
-        "A frantic desktop-UI minigame game where the player races to unsubmit an accidental art portfolio upload while popups, RAM pressure, and browser minigames spiral out of control.",
+        "A frantic Unity game set inside a collapsing desktop, where a student races to undo an accidental portfolio submission.",
       what:
-        "Open Your Browser is an Open Alpha Spring 2025 cohort game about a college applicant who accidentally submits embarrassing fanart in their portfolio and has to claw their way back through a collapsing computer before midnight. The game presents itself as a chaotic old desktop: popups, a virtual assistant, browser windows, time pressure, RAM pressure, and a chain of minigames all become part of the interface. I worked on the programming team, contributing to main game logic, RAM behavior, and minigame systems, especially the cookie rhythm game where cookies are timed against music and clicked on beat.",
+        "Open Your Browser was an Open Alpha Spring 2025 cohort game about a college applicant who submits embarrassing fanart by accident. Before midnight, they have to fight through popups, browser windows, RAM pressure, and minigames to undo it. I worked on the main game logic and RAM behavior, especially the cookie rhythm minigame where players click to the beat.",
+      collaboration: "I worked on the Open Alpha programming team, contributing to main-game state, RAM behavior, and the cookie rhythm minigame. We needed each minigame to report its result consistently so timing, RAM, and taskbar progress stayed in sync.",
       goals: [
         "Make the browser interface itself feel like the game, not just a container for separate minigames.",
         "Connect minigame outcomes to global pressure: time advances, RAM changes, and the taskbar communicates progress.",
@@ -1645,11 +1962,11 @@ window.PORTFOLIO_DATA = {
         "The desktop chaos had to stay stressful without making the player lose track of what they could click or fix."
       ],
       process: [
-        { title: "Build the main loop", body: "Contributed to the main game logic container where minigames run inside the desktop screen and report back to global state." },
-        { title: "Wire RAM outcomes", body: "Helped connect minigame completion and failure states to RAM behavior so the pressure meter changed as players survived or slipped." },
-        { title: "Implement rhythm timing", body: "Worked on the cookie rhythm game’s elapsed-time and target-time logic so cookies could be judged by how close the click was to the beat." },
-        { title: "Support minigame modularity", body: "Helped with minigame systems that needed reusable wrappers, especially for swapping CAPTCHA puzzle content and keeping scenes testable." },
-        { title: "Fix late-production friction", body: "Handled cleanup tasks such as retry-flow bugs, find-assistant feedback text, and credit-scene cleanup during the refinement pass." }
+        { title: "Build the main loop", body: "I contributed to the main game logic that runs minigames inside the desktop and receives their results." },
+        { title: "Wire RAM outcomes", body: "I helped connect wins and losses to RAM pressure so the meter reflected what the player was doing." },
+        { title: "Implement rhythm timing", body: "For the cookie game, I worked on elapsed song time and target hit times so clicks could be scored against the beat." },
+        { title: "Support minigame modularity", body: "I helped make the minigame wrappers reusable, particularly for swapping CAPTCHA puzzle content and testing scenes separately." },
+        { title: "Fix late-production friction", body: "Late in production, I worked through retry-flow bugs, find-assistant feedback text, and credit-scene cleanup." }
       ],
       technicalTitle: "RAM + minigame systems",
       technical: [
@@ -1688,20 +2005,20 @@ window.PORTFOLIO_DATA = {
         title: "Trailer + systems demo",
         trailers: [
           {
-            title: "Official trailer",
-            eyebrow: "Trailer",
-            src: "assets/open-your-browser/oyb-official-trailer.mp4",
-            poster: "assets/open-your-browser/oyb-cover-landscape.png",
-            body:
-              "The trailer captures the cohort game's desktop chaos, browser minigames, popups, and late-night portfolio panic in its public-facing form."
-          },
-          {
             title: "Game logic + pause demo",
             eyebrow: "Programming demo",
             src: "assets/open-your-browser/oyb-systems-demo.mp4",
             poster: "assets/open-your-browser/oyb-systems-demo-poster.png",
             body:
               "A development demo showing the desktop frame, RAM bar, taskbar, popup interaction, and virtual assistant layer that connected minigames back to the main loop."
+          },
+          {
+            title: "Official trailer",
+            eyebrow: "Trailer",
+            src: "assets/open-your-browser/oyb-official-trailer.mp4",
+            poster: "assets/open-your-browser/oyb-cover-landscape.png",
+            body:
+              "The trailer captures the cohort game's desktop chaos, browser minigames, popups, and late-night portfolio panic in its public-facing form."
           }
         ]
       },
@@ -1751,7 +2068,7 @@ window.PORTFOLIO_DATA = {
           alt: "A warning popup saying the computer is low on memory.",
           eyebrow: "RAM warning",
           title: "System pressure made visible",
-          body: "RAM was not just background state; the game turned memory pressure into visible warnings, failure pressure, and cleanup motivation.",
+          body: "RAM became a visible pressure meter. Warnings and failure risk gave players a reason to clear popups.",
           position: "center",
           fit: "contain",
           details: [
@@ -1769,22 +2086,18 @@ window.PORTFOLIO_DATA = {
           fit: "contain",
           details: [
             "Final boss pressure uses the same RAM-as-health framing.",
-            "Connects the minigame structure back to the portfolio narrative."
+            "Shows how the minigames report back to the main game."
           ]
         }
       ],
       solutions: [
-        "Helped make RAM a shared state that could be touched by minigames, popups, and fail conditions instead of living as a decorative UI bar.",
-        "Worked on rhythm-game timing so cookies had explicit target moments and clicks could be judged by beat accuracy.",
-        "Supported the main-game wrapper where minigames run inside a desktop frame and feed results back into time, RAM, and taskbar progress.",
-        "Helped make minigames easier to swap and test by contributing to generalized puzzle/minigame structures.",
-        "Used late-stage bug fixes and refinement work to keep the final sequence of minigames understandable under pressure."
+        "I helped make RAM a shared state that responds to minigames, popups, and failure conditions.",
+        "For the cookie game, I assigned target hit times and scored clicks by their distance from the beat. I also helped connect minigame results to the timer, RAM meter, and taskbar.",
+        "Reusable puzzle structures made it easier for the team to swap CAPTCHA content and test minigames separately."
       ],
       takeaways: [
-        "A good global pressure system has to be touched by many small interactions, but those interactions need one clear contract.",
-        "Rhythm games are timing systems before they are visual systems; beat accuracy depends on the audio clock, not just frame updates.",
-        "Desktop UI can be playful game language when every familiar annoyance has a mechanical consequence.",
-        "Cohort minigame projects need shared wrappers early so each team can build weird moments without breaking the whole loop."
+        "I learned to tie rhythm timing to the audio clock. Frame updates alone can drift from the beat.",
+        "RAM connected a lot of small interactions. Giving minigames a consistent way to report results helped the team keep the meter, timer, and taskbar in sync."
       ],
       gallery: [
         {
@@ -1820,7 +2133,7 @@ window.PORTFOLIO_DATA = {
         }
       ],
       launchNote:
-        "Built as an Open Alpha Spring 2025 cohort project. The case study focuses on my programming-team contributions to RAM behavior, minigame flow, and especially the cookie rhythm game’s timing logic.",
+        "We built Open Your Browser in the Open Alpha Spring 2025 cohort. The systems demo shows my work on RAM, minigame flow, and cookie rhythm timing.",
       cardNote: "Unity · RAM systems · rhythm minigame"
     },
     {
@@ -1843,9 +2156,10 @@ window.PORTFOLIO_DATA = {
         { label: "Process", url: "#process" }
       ],
       summary:
-        "A climate-themed tower defense game made for IndieCade Climate Jam 2025, where I contributed gameplay programming for animal-powered climate solutions, disaster waves, and global temperature pressure.",
+        "A released climate-themed tower defense game I helped program for IndieCade Climate Jam 2025.",
       what:
-        "Earthline Protocol is a released Windows tower defense game about protecting a city from natural and unnatural disasters. The game frames animals as exaggerated climate-change solutions: players place animal towers, manage waves of threats, and buy green-energy upgrades in the city center to keep global temperature from reaching a fail state. I contributed as a gameplay programmer, helping turn the jam design into playable logic around towers, waves, UI feedback, and the climate-pressure loop.",
+        "Earthline Protocol turns animal-powered climate solutions into a tower defense game. Players place towers, manage disaster waves, and buy green-energy upgrades before global temperature reaches the fail state. I helped program the tower, wave, UI, and temperature behavior for the Windows jam build.",
+      collaboration: "I worked with the jam team to turn the tower and wave design into playable logic. My contributions connected gameplay behavior with the UI feedback players needed to follow the climate pressure.",
       goals: [
         "Turn a serious climate premise into an approachable tower defense game with readable, playful animal defenders.",
         "Use familiar strategy-game language: towers, waves, projectiles, city health, global temperature, and scouting upcoming disasters.",
@@ -1862,22 +2176,22 @@ window.PORTFOLIO_DATA = {
         {
           title: "Define the tower defense frame",
           body:
-            "The design document shaped the game around 30 waves, health-based enemies, tower stats, global temperature pressure, and city health."
+            "The design document laid out 30 waves, enemy health, tower stats, city health, and rising global temperature. I used it to guide the gameplay implementation."
         },
         {
           title: "Build climate-solution towers",
           body:
-            "Animal towers such as Barricading Beaver, Carbon Capture, Flying Planter, Polar Air Solutions, Saltwater Purifier, and W.A.S.P. needed readable behavior, stats, and feedback."
+            "I helped build the animal tower behaviors and feedback. Each tower needed to communicate its role through movement and projectiles."
         },
         {
           title: "Create readable UI feedback",
           body:
-            "Build menus, temperature indicators, wave counters, and button states helped turn the climate premise into moment-to-moment strategy controls."
+            "I helped connect the build menus, temperature indicators, wave counters, and button states to the strategy loop."
         },
         {
           title: "Package the jam submission",
           body:
-            "The final itch.io page shipped the Windows build with the game description, controls, design document, and Climate Jam submission context."
+            "The team published the Windows build on itch.io with controls, the design document, and the Climate Jam context."
         }
       ],
       technicalTitle: "Gameplay + design system",
@@ -1918,7 +2232,7 @@ window.PORTFOLIO_DATA = {
           position: "center",
           fit: "cover",
           details: [
-            "Used as the landscape cover/header image for the portfolio card.",
+            "The landscape art introduces the game’s city and overgrown setting.",
             "Matches the public itch.io title presentation."
           ]
         },
@@ -1935,7 +2249,7 @@ window.PORTFOLIO_DATA = {
           alt: "Earthline Protocol temperature monitor UI icon.",
           eyebrow: "UI",
           title: "Temperature monitor",
-          body: "The monitor asset makes global temperature a visible pressure system rather than hidden state.",
+          body: "The temperature monitor lets players see how close the city is to the fail state.",
           fit: "contain"
         },
         {
@@ -1949,7 +2263,8 @@ window.PORTFOLIO_DATA = {
       ],
       gallery: [
         {
-          image: "assets/earthline-protocol/barricading-beaver.gif",
+          image: "assets/earthline-protocol/barricading-beaver-still.webp",
+          motion: "assets/earthline-protocol/barricading-beaver.mp4",
           alt: "Animated Barricading Beaver tower sprite from Earthline Protocol.",
           eyebrow: "Tower animation",
           title: "Barricading Beaver",
@@ -1957,7 +2272,8 @@ window.PORTFOLIO_DATA = {
           fit: "contain"
         },
         {
-          image: "assets/earthline-protocol/carbon-capture.gif",
+          image: "assets/earthline-protocol/carbon-capture-still.webp",
+          motion: "assets/earthline-protocol/carbon-capture.mp4",
           alt: "Animated Carbon Capture tower sprite from Earthline Protocol.",
           eyebrow: "Tower animation",
           title: "Carbon Capture",
@@ -1965,7 +2281,8 @@ window.PORTFOLIO_DATA = {
           fit: "contain"
         },
         {
-          image: "assets/earthline-protocol/flying-planter.gif",
+          image: "assets/earthline-protocol/flying-planter-still.webp",
+          motion: "assets/earthline-protocol/flying-planter.mp4",
           alt: "Animated Flying Planter tower sprite from Earthline Protocol.",
           eyebrow: "Tower animation",
           title: "Flying Planter",
@@ -1973,7 +2290,8 @@ window.PORTFOLIO_DATA = {
           fit: "contain"
         },
         {
-          image: "assets/earthline-protocol/polar-air-solutions.gif",
+          image: "assets/earthline-protocol/polar-air-solutions-still.webp",
+          motion: "assets/earthline-protocol/polar-air-solutions.mp4",
           alt: "Animated Polar Air Solutions tower sprite from Earthline Protocol.",
           eyebrow: "Tower animation",
           title: "Polar Air Solutions",
@@ -1981,7 +2299,8 @@ window.PORTFOLIO_DATA = {
           fit: "contain"
         },
         {
-          image: "assets/earthline-protocol/saltwater-purifier.gif",
+          image: "assets/earthline-protocol/saltwater-purifier-still.webp",
+          motion: "assets/earthline-protocol/saltwater-purifier.mp4",
           alt: "Animated Saltwater Purifier tower sprite from Earthline Protocol.",
           eyebrow: "Tower animation",
           title: "Saltwater Purifier",
@@ -1989,7 +2308,8 @@ window.PORTFOLIO_DATA = {
           fit: "contain"
         },
         {
-          image: "assets/earthline-protocol/wasp.gif",
+          image: "assets/earthline-protocol/wasp-still.webp",
+          motion: "assets/earthline-protocol/wasp.mp4",
           alt: "Animated W.A.S.P. tower sprite from Earthline Protocol.",
           eyebrow: "Tower animation",
           title: "W.A.S.P.",
@@ -1998,19 +2318,16 @@ window.PORTFOLIO_DATA = {
         }
       ],
       solutions: [
-        "Framed climate action as a tactical defense loop so players could act on the theme instead of only reading about it.",
-        "Used animal towers to make climate solutions more memorable, approachable, and readable at game scale.",
-        "Kept UI feedback simple and high-contrast so build, wave, and temperature decisions remained readable.",
-        "Paired the public itch.io release with design documentation so the game has both a playable build and a clear process record."
+        "I helped connect the climate theme to tower choices, disaster waves, and rising temperature.",
+        "The animal towers use distinct movement and projectile feedback to communicate their roles. Build, wave, and temperature UI kept the main decisions visible.",
+        "We released the Windows build on itch.io with the design document and jam materials."
       ],
       takeaways: [
-        "Climate games work best when the theme becomes a mechanic the player can reason about.",
-        "A jam game needs feedback that communicates quickly: silhouette, role, motion, and affordance all matter.",
-        "Tower defense is a useful structure for climate systems because it naturally combines preparation, crisis response, and long-term pressure.",
-        "Documentation helped the team keep the serious premise and approachable art direction moving in the same direction."
+        "I liked seeing the climate premise become something players could act on through tower choices, waves, and temperature pressure.",
+        "The jam pace made readable feedback especially useful. Distinct tower movement and clear UI helped communicate each animal’s role."
       ],
       launchNote:
-        "Published on itch.io as a Windows game for IndieCade Climate Jam 2025. The linked PDFs include the local tower defense design document and IndieCade game-jam packet.",
+        "The Windows build is on itch.io for IndieCade Climate Jam 2025. The PDFs include our tower defense design document and jam packet.",
       cardNote: "IndieCade jam · gameplay programming · climate game"
     },
     {
@@ -2032,9 +2349,10 @@ window.PORTFOLIO_DATA = {
         { label: "Process", url: "#process" }
       ],
       summary:
-        "A TAC 485 Programming Games Engine final where I was given the assets and models, then coded the playable Q*bert-style loop, board generation, movement, enemies, collisions, and win/loss states.",
+        "A Q*bert-style engine final where I coded the board, movement, hazards, collisions, and win and reset conditions using supplied assets.",
       what:
-        "Q*bert Engine Final was my programming-games-engine final project. The supplied material gave me character assets, models, animations, textures, shaders, and level data, but I had to code the actual game behavior: the generated cube pyramid, diagonal grid movement, jump arcs, color-changing cube state, enemy spawning, snake-chase behavior, collision checks, fall resets, and win conditions. The page uses gameplay capture to show the implementation without exposing the full local course source.",
+        "For my TAC 485 programming games engine final, I received the models, animations, textures, shaders, and level data. I built the playable behavior around them, including the cube pyramid, diagonal jumps, changing cube colors, enemy spawning, snake pursuit, collisions, and resets.",
+      collaboration: "I implemented the game logic for this individual engine assignment. I used the supplied models and level data, then connected board generation, player movement, enemy behavior, and win checks into a complete loop.",
       goals: [
         "Turn supplied assets and models into a complete playable Q*bert-style game loop.",
         "Generate the isometric cube pyramid and per-cube completion state through code.",
@@ -2047,33 +2365,33 @@ window.PORTFOLIO_DATA = {
         "Board movement had to work on a triangular pyramid grid, where valid neighbors change depending on row and column.",
         "Enemies needed their own timing and state rules while still colliding cleanly with the player on shared cube positions.",
         "Invalid jumps had to become readable fall/reset moments instead of silent input failures.",
-        "The portfolio should show the technical work without exposing the full local course project source."
+        "The gameplay recording shows the implementation. The full course source stays local."
       ],
       process: [
         {
           title: "Read the supplied level and assets",
           body:
-            "Used the provided Qbert level data, character meshes, animation clips, textures, and shaders as the foundation for the playable implementation."
+            "I started with the supplied level data, meshes, animations, textures, and shaders, then connected them to the game logic."
         },
         {
           title: "Build the board model",
           body:
-            "Coded a generated seven-row cube pyramid, including per-cube top colors and completion state so the board could react to player hops."
+            "I wrote a seven-row pyramid generator and tracked each cube’s row, column, top color, and completion state."
         },
         {
           title: "Implement player movement",
           body:
-            "Mapped W/A/S/D and arrow keys to four diagonal jump directions, then used jump-start, jump-target, timer, and sine-height state to animate each hop."
+            "I mapped the direction keys to four diagonal moves. A jump timer and sine curve gave each valid move its arc."
         },
         {
           title: "Add hazards and snake AI",
           body:
-            "Built red-sphere hazards, purple-sphere hatching behavior, and a snake chase routine that evaluates valid neighboring cubes and moves toward the player."
+            "I added red-sphere hazards, purple-sphere hatching, and snake pursuit that selects a valid neighboring cube toward the player."
         },
         {
           title: "Tie outcomes together",
           body:
-            "Connected collisions, falling, resets, cube completion, and all-cube win checks so the engine demo became a full game loop."
+            "I connected collisions, falls, resets, cube completion, and the win check so a full round could run."
         }
       ],
       technicalTitle: "Coded gameplay systems",
@@ -2150,20 +2468,16 @@ window.PORTFOLIO_DATA = {
         }
       ],
       solutions: [
-        "Generated the board in code so movement, cube state, enemy positions, and completion checks all shared the same row/column model.",
-        "Used a jump state with start position, target position, timer, duration, and sine-height offset to make discrete grid moves feel animated.",
-        "Handled invalid moves as falling/reset behavior so player mistakes became visible feedback.",
-        "Separated enemy state machines from player movement while keeping collisions grounded in the same board-position model.",
-        "Kept the public page focused on gameplay capture because the source lives in a local course project."
+        "I generated the pyramid in code and shared its row and column model across movement, enemy positions, collisions, and completion checks.",
+        "Each jump uses a start, target, timer, duration, and sine-height offset. Invalid moves trigger a fall and reset.",
+        "Enemy state machines run separately from player movement while using the same board positions for collisions."
       ],
       takeaways: [
-        "A simple arcade game becomes an engine exercise once every visual asset needs code to make it playable.",
-        "Board-coordinate logic is the backbone: movement, AI, collision, reset, and win checks become easier when they share one model.",
-        "Discrete movement still needs motion feel. The jump arc and fall behavior make grid logic feel physical.",
-        "A focused gameplay capture can explain a local class project without publishing the full source."
+        "Sharing board coordinates across movement, enemy behavior, collisions, and win checks made the game easier to reason about.",
+        "The grid was discrete, but the jumps still needed to feel physical. I used a timed arc and fall behavior to make the movement readable."
       ],
       launchNote:
-        "Built locally as a TAC 485 Programming Games Engine final. The assets and models were supplied for the assignment; I coded the gameplay systems, integration, and playable loop. Source/build files remain local course work, so the page documents the implementation with gameplay capture and replaceable media slots.",
+        "I built this locally for the TAC 485 Programming Games Engine final using supplied models and assets. The gameplay recording shows the loop I coded. The course source and build remain local.",
       cardNote: "C++ engine · supplied assets · coded gameplay loop"
     },
     {
@@ -2185,9 +2499,10 @@ window.PORTFOLIO_DATA = {
         { label: "Process", url: "#process" }
       ],
       summary:
-        "A physical board game prototype about quirky exorcists in a supernatural museum, built through iterative playtests, usability feedback, and component redesign.",
+        "A physical board game about exorcists trapped in a supernatural museum, refined through playtests and clearer components.",
       what:
-        "Yokai Paradox is a CTIN 488 board game prototype about three exorcists trapped inside a supernatural museum and trying to uncover the powerful Yokai Aiko. I worked as a game designer and playtest/usability lead, helping shape the double-sided board concept, rethink rules after confused playtests, and make the final version easier to learn through clearer setup guidance, diagrams, and revised components.",
+        "Yokai Paradox started as a CTIN 488 prototype about three exorcists searching for Yokai Aiko. We liked the idea of a double-sided board, but playtests showed where the rules and setup could confuse new players. I helped revise the rules, diagrams, and components around what we saw at the table.",
+      collaboration: "I helped design the prototype and led playtesting and usability. I worked with the team to revise the double-sided board rules, then used player confusion to guide clearer setup instructions, diagrams, and components.",
       goals: [
         "Create a mysterious exorcist board game where players feel tension, discovery, and shifting trust.",
         "Make the double-sided board idea playable instead of only visually interesting.",
@@ -2201,10 +2516,10 @@ window.PORTFOLIO_DATA = {
         "Usability feedback had to become specific revisions: clearer rulebook language, diagrams, and more readable components."
       ],
       process: [
-        { title: "Prototype the premise", body: "Built early physical components around the exorcist museum concept, then tested whether the double-sided board idea could hold up in actual play." },
-        { title: "Observe confusion", body: "Used in-class playtests to watch where players got stuck, especially around board sides, rule interpretation, and tension level." },
-        { title: "Revise for usability", body: "Helped rework the rules and setup language so the game could be learned more easily by new players." },
-        { title: "Polish components", body: "Worked through character cards, board modifications, and presentation material so the prototype felt cohesive and playable." }
+        { title: "Prototype the premise", body: "We built early physical components around the museum premise and tried the double-sided board at the table." },
+        { title: "Observe confusion", body: "In class playtests, I watched where people got stuck on board sides, rule interpretation, and the level of tension." },
+        { title: "Revise for usability", body: "I helped revise the rules and setup language so new players could get started with less guidance." },
+        { title: "Polish components", body: "We refined character cards, board changes, and presentation materials into a cohesive playable prototype." }
       ],
       technicalTitle: "Usability + prototype loop",
       technical: [
@@ -2296,19 +2611,15 @@ window.PORTFOLIO_DATA = {
         }
       ],
       solutions: [
-        "Shifted from a clever board concept toward a playable rule structure after observing confusion in real playtests.",
-        "Treated setup guidance and diagrams as part of the user experience, not just documentation.",
-        "Used character and lore pieces to keep the supernatural tone visible while mechanics were being simplified.",
-        "Balanced design ambition with usability so the final prototype could be taught and tested more reliably."
+        "I helped turn the double-sided board concept into rules we could teach and test after the first playtests exposed confusion.",
+        "I used setup guidance and diagrams to help new players start. Character and lore cards kept the supernatural museum theme visible as we simplified the mechanics."
       ],
       takeaways: [
-        "Physical game usability is immediate: confused players reveal rule problems faster than a designer can explain them away.",
-        "A novel board mechanic needs a clean mental model before it can become fun.",
-        "Playtest leadership means turning observation into next-step revisions instead of only collecting opinions.",
-        "Strong components help players understand tone, but rules still need to carry the first play experience."
+        "The first playtests showed me where the double-sided board confused people. We had to make the relationship between its two sides clearer before the mechanic could work.",
+        "I used those observations to help revise the setup instructions, diagrams, and components for new players."
       ],
       launchNote:
-        "Built as a CTIN 488 physical game prototype. The linked PDF and cropped process images document the development path from early concept to final playable iteration.",
+        "We built Yokai Paradox as a CTIN 488 physical prototype. The PDF and process photos follow the board and rules from the early concept through the final playtest.",
       cardNote: "board game · usability · playtest lead"
     },
     {
@@ -2330,9 +2641,10 @@ window.PORTFOLIO_DATA = {
         { label: "Card gallery", url: "#gallery" }
       ],
       summary:
-        "A one-vs-one escape-room-inspired physical game where players compete in dexterity challenges to earn clues, guess the mythic being sealing the Witch's house, and escape first.",
+        "A one-on-one physical escape game where dexterity challenges earn clues to the mythic being sealing the Witch’s house.",
       what:
-        "Hansel vs. Gretel began from four class constraints: one player versus one player, physical dexterity, a fairy-tale or myth premise, and a solution objective. The team built a board-game version of an escape room: players are trapped in the Witch's house, compete in physical challenges, earn hints, and try to identify the mythic being sealing the exit. If nobody guesses correctly by the final room, the player who won the most challenges wins instead. The presentation documents the shift from early key-word and door-unlock ideas toward a clue-driven mythic guessing game that asks players to use both their bodies and their minds.",
+        "Hansel vs. Gretel began with four class constraints. We needed one-on-one play, physical dexterity, a fairy-tale or myth premise, and a solution objective. Our team made an escape-room board game where players compete for hints and try to identify the being sealing the exit. If nobody gets it by the final room, the player who won the most challenges wins.",
+      collaboration: "I contributed game design and art to the physical prototype. We used playtests to revise the challenges, visual instructions, and hint distribution so both players could stay involved.",
       goals: [
         "Make a physical game that combines fast dexterity challenges with a real deduction objective.",
         "Use the Hansel and Gretel premise to frame the escape-room structure around a Witch's house and a sealed exit.",
@@ -2350,23 +2662,23 @@ window.PORTFOLIO_DATA = {
       process: [
         {
           title: "Roll and interpret constraints",
-          body: "Started from one-vs-one interaction, physical dexterity, fairy tale/myth premise, and solution objective, then looked for a structure where those constraints could work together."
+          body: "We started with one-on-one play, physical dexterity, a fairy-tale or myth premise, and a solution objective. We looked for a game where all four could fit."
         },
         {
           title: "Build the escape-room premise",
-          body: "Landed on Hansel and Gretel and framed the game around escaping the Witch's house by discovering what mythic being seals the exit."
+          body: "We landed on the Witch’s house, with players trying to discover what mythic being had sealed the exit."
         },
         {
           title: "Prototype challenge clues",
-          body: "Moved away from finding key words to unlock a door and toward winning physical challenges to earn hints for a mythic-being answer."
+          body: "The early idea involved finding key words to unlock a door. We shifted to earning hints through physical challenges."
         },
         {
           title: "Run the first playtest",
-          body: "Found that the overall game rules were understood quickly, but individual challenge instructions, four-player handling, and some physical tasks needed revision."
+          body: "The first test showed that players understood the overall rules quickly. Individual challenge instructions, four-player handling, and some physical tasks still needed work."
         },
         {
           title: "Revise and test again",
-          body: "Replaced problematic challenges, added pictures, reworded rules around the trapped Hansel and Gretel premise, and changed hint distribution for comeback potential."
+          body: "We replaced problematic challenges, added pictures, rewrote the rules around the trapped characters, and adjusted hints to leave room for a comeback."
         }
       ],
       technicalTitle: "Prototype system",
@@ -2515,22 +2827,16 @@ window.PORTFOLIO_DATA = {
         }
       ],
       solutions: [
-        "Focused on physical dexterity first, then integrated the solution layer through clues and mythic-being guesses.",
-        "Changed the answer category from early quote and fairy-tale ideas into mythical beings so hints could guide deduction more clearly.",
-        "Removed or replaced challenges that felt like strength or endurance tests instead of dexterity games.",
-        "Added pictures and clearer wording because players did not want to learn unfamiliar physical challenges through dense text alone.",
-        "Adjusted hint distribution to create comeback potential, then identified the need to rebalance final hints so they are not giveaways.",
-        "Used two rounds of playtest data to compare challenge clarity, hint usefulness, dramatic engagement, and learning speed."
+        "We shifted the answer from early quote and fairy-tale ideas to a mythic being, giving the challenge hints a clearer purpose.",
+        "I helped replace strength and endurance tasks with dexterity challenges and added pictures to the instructions.",
+        "Across two playtest rounds, we compared challenge clarity, hint usefulness, engagement, and learning speed. We adjusted hint distribution to leave room for a comeback."
       ],
       takeaways: [
-        "Hybrid constraints work better when one pillar is stabilized first and the second is integrated deliberately.",
-        "Players do not like reading long instructions during physical play; diagrams and demonstrations matter.",
-        "End-game balance is emotional design: the winner should feel triumphant and deserving, not lucky because of one obvious hint.",
-        "Terms like mythic need to be defined for players instead of assumed.",
-        "Specialized team roles and regular progress updates helped the group move from rough concept to tested prototype."
+        "The first tests showed that players understood the overall game quickly but needed clearer challenge instructions. Pictures and demonstrations helped.",
+        "I learned to pay attention to how the final guess felt. The team adjusted hint distribution so a player could make a comeback without the answer becoming too obvious."
       ],
       launchNote:
-        "The mechanics presentation PDF and original card PDF are included as local portfolio records. The presentation documents the constraint roll, two playtest iterations, data tables, next steps, and design/communication lessons.",
+        "The mechanics presentation and card PDF show the prototype. The presentation covers our starting constraints, two playtest rounds, the data, and what we changed.",
       cardNote: "escape-room prototype · dexterity · playtest iteration"
     },
     {
@@ -2551,9 +2857,10 @@ window.PORTFOLIO_DATA = {
         { label: "Process", url: "#process" }
       ],
       summary:
-        "A physical board-game mod about escaping with treasure while raising competition and tension through drafting, playtesting, and iterative mechanics changes.",
+        "A board-game modification about escaping a museum with a jewel, revised through internal, class, and external playtests.",
       what:
-        "Race Against Thieves: Up the River Mod is a mechanics-focused board game prototype about players racing out of a museum with a jewel while the table feels the pressure of pursuit. I worked as a game designer and helped with the art, contributing to the physical prototype, test materials, and revisions that made competition and tension clearer across internal, class, and external playtests.",
+        "For Race Against Thieves: Up the River Mod, we wanted the race out of the museum to feel competitive all the way to the end. I helped design the physical prototype and test materials. Class playtests showed that the tension wasn’t coming through strongly enough, so we revised the mechanics and took them to external players.",
+      collaboration: "I contributed game design, physical materials, and art. I worked with the group through internal, class, and external playtests to see whether our revisions made the competition more engaging.",
       goals: [
         "Make players feel tense competition as they race through the game.",
         "Use an Up the River-style mod structure while creating a new museum-thief experience.",
@@ -2567,10 +2874,10 @@ window.PORTFOLIO_DATA = {
         "The mod had to preserve the race feeling while adding a stronger thief/museum theme."
       ],
       process: [
-        { title: "Draft the mod", body: "Sketched the game structure, board path, and mechanics around a competitive escape premise." },
-        { title: "Run internal tests", body: "Used group playtesting to feel the competition directly and discuss improvements before class testing." },
-        { title: "Observe class play", body: "Watched how classmates interacted with the prototype and identified that tension was not landing strongly enough." },
-        { title: "Revise and test externally", body: "Created new mechanics, refined art and board materials, then tested with external players to compare reactions." }
+        { title: "Draft the mod", body: "I helped sketch the board path and mechanics around the race to escape with the jewel." },
+        { title: "Run internal tests", body: "We played the first version ourselves to see where the competition felt strong and where it fell flat." },
+        { title: "Observe class play", body: "I watched classmates play and noticed that the tension we wanted wasn’t coming through strongly enough." },
+        { title: "Revise and test externally", body: "We revised the mechanics and board materials, then took the next version to external players to compare their reactions." }
       ],
       technicalTitle: "Mechanics + playtesting",
       technical: [
@@ -2653,19 +2960,15 @@ window.PORTFOLIO_DATA = {
         }
       ],
       solutions: [
-        "Used the experience goal as the filter for revisions: if a mechanic did not increase race tension, it needed another pass.",
-        "Compared internal, class, and external playtests to see whether the same mechanics felt different across audiences.",
-        "Helped with art and component clarity so players could read the museum-thief premise quickly.",
-        "Turned a broad mod concept into a specific board, card, and playtest package."
+        "We used the competition goal to judge revisions, then compared internal, class, and external playtests.",
+        "I helped refine the board and card art so players could read spaces, obstacles, and the museum-thief premise quickly."
       ],
       takeaways: [
-        "Experience goals are useful only when playtests can challenge them.",
-        "Competition is not automatic in a race game; the rules have to create meaningful pressure.",
-        "External playtests are valuable because they reveal which explanations and mechanics survive outside the classroom.",
-        "Art help for physical prototypes matters most when it improves readability and theme at the table."
+        "I learned that a race only feels competitive when the rules give players meaningful ways to pressure one another.",
+        "The external tests let us see which explanations and mechanics held up outside the classroom. The art also had to make spaces and obstacles easy to read at the table."
       ],
       launchNote:
-        "Built as a CTIN 488 mechanics project. The linked presentation PDF and cropped photos show the drafting, playtesting, revision, and external testing process.",
+        "We built this for CTIN 488. The presentation and photos show the draft, class playtest, revisions, and external testing.",
       cardNote: "board game mod · playtesting · art help"
     },
     {
@@ -2690,9 +2993,10 @@ window.PORTFOLIO_DATA = {
         { label: "Process notes", url: "#process" }
       ],
       summary:
-        "A 2024-2025 cultural production cycle where I served as PACE Director, oversaw PACF and PACN production, wrote the Pamana script, and directed rehearsals toward the final stage show.",
+        "A 2024–2025 cultural production season where I led PACE, wrote the Pamana script, and directed skit rehearsals for the final show.",
       what:
-        "Pamana was Troy Philippines' 33rd Annual Pilipinx American Culture Night, built as the main stage event in a larger Pilipinx American Culture Events season. As PACE Director, I carried the production from PACF, the prelude culture festival, into PACN, the full show. My work combined executive production, script writing, rehearsal direction, cast coordination, technical planning, and cultural stewardship. I wrote the PACN script around an eight-scene story of friendship, family, distance, homecoming, and inherited memory, then directed skit rehearsals so the actors, dance transitions, vocal performances, and technical cues could land as one cohesive production.",
+        "Pamana was Troy Philippines’ 33rd Annual Pilipinx American Culture Night. As PACE Director, I guided the season from the PACF prelude festival to the full stage show. I wrote a 36-page final script around friendship, family, distance, and inherited memory, then directed skit rehearsals and coordinated the production with performers and technical crew.",
+      collaboration: "I wrote the script and led skit rehearsals as PACE Director. I coordinated actors, performance teams, and the technical crew around a shared scene plan so lighting, sound, entrances, and dance transitions could support the story.",
       goals: [
         "Oversee the full 2024-2025 PACE production cycle, from PACF as the cultural prelude to PACN as the culminating stage show.",
         "Write a PACN script that could carry Pamana's emotional arc while leaving space for dance, music, and community performance.",
@@ -2705,38 +3009,38 @@ window.PORTFOLIO_DATA = {
         "The script needed to carry an eight-scene narrative while also making room for cultural dances, Troy Phi Voices, scene changes, and technical transitions.",
         "Rehearsal time had to balance line work, blocking, relationship-building, feedback, performer confidence, and full-production timing.",
         "Production leadership involved many different document streams: budgets, contracts, checklists, coordinator notes, sponsorship, headshots, attendance, and performer communication.",
-        "A public portfolio page needs to show the scale of the work without exposing private cast information or internal production files."
+        "I’ve kept private cast information and internal production files out of the public materials."
       ],
       process: [
         {
           title: "Lead the PACE season",
           body:
-            "Managed the broader culture-events arc so PACF could introduce community, performance, and cultural context before PACN carried that energy into the main stage production."
+            "As PACE Director, I coordinated the season from the fall PACF culture festival through the spring PACN stage production."
         },
         {
           title: "Write the Pamana script",
           body:
-            "Built a 36-page final draft around Carlos, AJ, their barkada, family, distance, and the idea of pamana as an inheritance of memory, love, and belonging."
+            "I wrote the 36-page final draft around Carlos, AJ, their barkada, and the idea of pamana as an inheritance of memory, love, and belonging."
         },
         {
           title: "Direct skit rehearsals",
           body:
-            "Used rehearsal goals, character objectives, relationship dynamics, and actor feedback to shape performances beyond line delivery."
+            "In rehearsals, I used character objectives, relationship dynamics, and actor feedback to shape the performances beyond line delivery."
         },
         {
           title: "Map story to stage",
           body:
-            "Translated the script into a scene-by-scene technical plan covering settings, lighting, audio, entrances, exits, dance transitions, and emotional focus."
+            "I translated the script into a scene-by-scene plan for settings, lighting, audio, entrances, exits, and dance transitions."
         },
         {
           title: "Coordinate production teams",
           body:
-            "Kept cast materials, performance team handoffs, rehearsal attendance, sponsorship, headshots, and run-of-show needs moving through the production calendar."
+            "I tracked cast materials, performance handoffs, attendance, sponsorship, headshots, and run-of-show needs through the production calendar."
         },
         {
           title: "Bring Pamana to show night",
           body:
-            "Guided the final rehearsal and tech push so the writing, performers, dances, vocal pieces, and technical cues could resolve into a public performance."
+            "For the final tech and rehearsal push, I helped align the skit, dances, vocals, and cues for the public show."
         }
       ],
       technicalTitle: "Production system",
@@ -2779,19 +3083,14 @@ window.PORTFOLIO_DATA = {
         }
       ],
       solutions: [
-        "Treated PACN as both a story and a production system: the script, rehearsals, technical plan, and operations documents all had to work together.",
-        "Used PACF as the prelude to build momentum and cultural context before the larger PACN performance cycle.",
-        "Wrote scene transitions that could hand off naturally into dances and vocal pieces instead of treating performances as disconnected inserts.",
-        "Directed rehearsals around relationships and stakes so the central friendship carried emotional continuity across childhood, adolescence, migration, letters, and return.",
-        "Maintained a documentation stack that made a large student production easier to coordinate across cast, coordinators, finance, marketing, and performance teams.",
-        "Built transition materials so the next coordinators could inherit process knowledge, not just final memories."
+        "I coordinated the season from the PACF prelude through the PACN stage show. The script, rehearsals, technical plan, and production documents all had to line up.",
+        "I wrote transitions for dance and vocal performances and directed rehearsals around the characters’ relationships and stakes.",
+        "I kept the production records and prepared transition materials for the next coordinators."
       ],
       takeaways: [
-        "PACE leadership made production feel like systems design: every rehearsal, document, cue, and team handoff affected the final audience experience.",
-        "Writing for PACN meant writing for bodies in space, not just dialogue on a page. The story had to make room for dances, songs, pauses, and transitions.",
-        "Good directing is specific without flattening actors. The best notes gave performers something playable: a need, obstacle, tactic, or relationship shift.",
-        "Cultural production carries emotional stakes because it is also community memory. Pamana needed care, clarity, and trust from the people making it.",
-        "The production documents matter because they turn one night's show into an archive another team can learn from."
+        "Leading PACE made me see how each rehearsal, cue, and handoff affected the audience’s experience.",
+        "Writing for the stage meant making room for movement, songs, pauses, and transitions. In rehearsal, I gave actors specific objectives and obstacles they could play with.",
+        "The production documents also left a record that another team could use when planning its own season."
       ],
       gallery: [
         {
@@ -2858,7 +3157,7 @@ window.PORTFOLIO_DATA = {
         }
       ],
       launchNote:
-        "The links above point to the public PACN: Pamana show recording, PACF prelude, full PACN program PDF, full script PDF, and technical planning document. Cast records, budget sheets, rehearsal attendance, and coordinator files stay local/private, but they shaped the production system behind the public performance.",
+        "The links include the public Pamana recording, PACF prelude, PACN program, script, and technical plan. I kept cast records, budgets, attendance, and coordinator files private.",
       cardNote: "PACE director · PACN writer · rehearsals"
     },
     {
@@ -2881,9 +3180,10 @@ window.PORTFOLIO_DATA = {
         { label: "Rehearsal process", url: "#process" }
       ],
       summary:
-        "A 2025-2026 PACN stageplay where I served as a scriptwriter and helped the PACE directors run stageplay rehearsals, contributing to the story without holding a director title.",
+        "A 2025–2026 PACN stageplay I co-wrote, with rehearsal support for the PACE directors.",
       what:
-        "Pagkakaisa was the 2025-2026 Pilipinx American Culture Night stageplay built around a new Filipino Studies class, a friend group navigating representation and belonging, and a university learning what it means to build culture with the community in the room. I was a scriptwriter for the stageplay and helped the PACE directors run rehearsals. I was not a director this year, so my contribution lived in the writing, actor notes, rehearsal flow, scene work, and making sure the stageplay connected cleanly to the larger PACN production.",
+        "Pagkakaisa follows a friend group around a new Filipino Studies class and asks what it means for a university to build culture with the community in the room. I co-wrote the stageplay and supported the PACE directors during rehearsals. My work covered dialogue, scene flow, actor notes, and the timing between the play and the larger show.",
+      collaboration: "I co-wrote the stageplay with Angelica Baclig and helped the PACE directors run rehearsals. I worked on scene flow, actor notes, timing, and handoffs between the stageplay and the larger program.",
       goals: [
         "Help write a stageplay that could carry Pagkakaisa's themes of unity, representation, Filipino Studies, and community accountability.",
         "Assist the PACE directors during stageplay rehearsals without overstating my role as a director.",
@@ -2892,7 +3192,7 @@ window.PORTFOLIO_DATA = {
         "Keep my rehearsal help practical: actor notes, scene pacing, relationship beats, transitions, and performance readiness."
       ],
       constraints: [
-        "I was not a director for the 2025-2026 season, so the portfolio needed to name the contribution precisely: scriptwriter and rehearsal collaborator.",
+        "For the 2025–2026 season, my role was scriptwriter and rehearsal collaborator. The PACE directors led the production.",
         "The stageplay had to fit inside a larger PACN show with speeches, dances, Troy Phi Voices, quick changes, and production transitions.",
         "The story needed to handle representation across Luzon, Visayas, Mindanao, Metro Manila, multiracial identity, and Filipino Studies without flattening the characters.",
         "My rehearsal work had to align with the PACE directors' vision while still giving actors clear, playable notes.",
@@ -2902,32 +3202,32 @@ window.PORTFOLIO_DATA = {
         {
           title: "Shape the concept",
           body:
-            "Developed the story around a new Filipino Studies dance class, a friend group looking for cultural connection, and the tension between institutional representation and community knowledge."
+            "I helped shape the story around a new Filipino Studies dance class, a group of friends, and the tension between institutional representation and community knowledge."
         },
         {
           title: "Write the stageplay",
           body:
-            "Worked on the Pagkakaisa script credited to Angelica Baclig and Joshua Guico, building dialogue, scene flow, character conflict, and performance handoffs."
+            "Angelica Baclig and I co-wrote the script, working through dialogue, scene flow, character conflict, and performance handoffs."
         },
         {
           title: "Build character material",
           body:
-            "Used character breakdowns, performance notes, and audition sides to clarify each role's emotional engine before rehearsals."
+            "I used character breakdowns, performance notes, and audition sides to give actors a clearer sense of each role’s stakes."
         },
         {
           title: "Assist rehearsals",
           body:
-            "Helped the PACE directors run stageplay rehearsals through scene work, actor timing, relationship beats, and practical staging needs."
+            "I supported the PACE directors in rehearsals with scene work, timing, relationship beats, and practical staging notes."
         },
         {
           title: "Integrate performances",
           body:
-            "Aligned scenes around Traditional Tinikling, TPV, Sayaw sa Bangko, Singkil, Cariñosa, Modern Hip Hop, Lumagen, and Modern Tinik transitions."
+            "We aligned scenes with the dance transitions, including Traditional Tinikling, TPV, Sayaw sa Bangko, Singkil, Cariñosa, Modern Hip Hop, Lumagen, and Modern Tinik."
         },
         {
           title: "Track show flow",
           body:
-            "Used show-order and costume-change planning to keep stageplay moments aware of speeches, quick changes, dances, and production timing."
+            "I used the show order and costume-change plan to keep stageplay timing in sync with speeches, dances, quick changes, and blackouts."
         }
       ],
       technicalTitle: "Stageplay system",
@@ -2936,7 +3236,7 @@ window.PORTFOLIO_DATA = {
           eyebrow: "Role clarity",
           title: "Scriptwriter, not director",
           body:
-            "The case study names the boundary clearly: I helped write the stageplay and assisted rehearsals, while the PACE directors held the formal directing role."
+            "I co-wrote the stageplay and supported rehearsals. The PACE directors held the formal directing roles."
         },
         {
           eyebrow: "Narrative",
@@ -2970,19 +3270,14 @@ window.PORTFOLIO_DATA = {
         }
       ],
       solutions: [
-        "Framed the Filipino Studies class as both a plot device and a production container, giving the show a natural way to introduce dance, history, conflict, and repair.",
-        "Used the friend group's fracture to make Pagkakaisa mean something earned, not just stated: unity comes after disagreement, accountability, and listening.",
-        "Built performance transitions into the script so PACN dances and TPV numbers could emerge from scene context.",
-        "Created audition and character material that helped actors understand not only what their characters say, but what they are trying to protect.",
-        "Helped rehearsals stay aligned with the PACE directors by focusing on execution instead of taking ownership of the director role.",
-        "Kept private production materials local while linking the public show recording for the portfolio."
+        "I co-wrote the Filipino Studies class story with Angelica Baclig and helped build dance and vocal transitions into the scenes.",
+        "I prepared character material and rehearsal notes around what the actors’ characters were trying to protect.",
+        "I supported the PACE directors with timing, scene work, and staging. The public show recording and script are linked here."
       ],
       takeaways: [
-        "A collaborator role still shapes a production when the writing, rehearsal notes, and actor work are clear.",
-        "Role clarity matters. This year taught me how to contribute strongly without claiming a title I did not hold.",
-        "Stage writing for PACN means writing around music, dance, blackout timing, quick changes, and bodies moving through a live room.",
-        "Pagkakaisa works because unity is not treated as automatic; the characters have to move through discomfort before solidarity feels honest.",
-        "Helping run rehearsals made the script more practical because every line had to survive timing, actor energy, staging, and production constraints."
+        "I learned a lot from contributing as a writer and rehearsal collaborator while the PACE directors led the production.",
+        "The script had to work around music, dance, quick changes, and blackouts. Helping in rehearsals made those timing constraints very real.",
+        "For me, the story works because the characters have to move through discomfort before their solidarity feels honest."
       ],
       gallery: [
         {
@@ -3001,7 +3296,7 @@ window.PORTFOLIO_DATA = {
         }
       ],
       launchNote:
-        "The public link points to the full PACN: Pagkakaisa show recording. The page also includes the full-script PDF and available show-order PDF; audition notes, cast notes, and private rehearsal materials stay local/private.",
+        "The links include the full show recording, script, and available show order. I’ve kept audition notes, cast notes, and private rehearsal materials local.",
       cardNote: "scriptwriter · rehearsal help · PACN"
     }
   ]

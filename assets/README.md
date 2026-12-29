@@ -1,10 +1,5 @@
-# Assets
+# Portfolio media
 
-Portfolio media lives here, grouped by project or site section.
+Media used by the site lives here, grouped by project or site section. Project and gallery references are in `data.js`. Shared artwork and cursors are referenced by `index.html` and `styles.css`.
 
-- `site-background.avif` and `site-covers/` shape the shared page atmosphere and archive heroes.
-- Project folders such as `photo-diary/`, `playtestiq/`, `glorgo/`, `neuromancer/`, `open-your-browser/`, and `pacn/` hold case-study media.
-- `design-gallery/` holds posters, portraits, esports graphics, semester dumps, and motion pieces.
-- Top-level legacy files stay only when they are still referenced by `data.js`.
-
-Keep new assets project-specific when possible, optimize large screenshots before committing, and remove files once they are no longer referenced.
+Keep screenshots, recordings, and documents tied to the work they actually show. For new media, add a descriptive filename and an accessible description in `data.js`. The font license is in `fonts/manrope-OFL.txt`.
