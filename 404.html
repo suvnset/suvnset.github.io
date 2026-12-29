@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Joshua Guico</title>
+    <link rel="icon" href="/gu.ico?v=2" />
+    <script>
+      // old page name -> where that stuff lives now
+      const pages = {
+        "software.html": "work",
+        "games.html": "work",
+        "production.html": "work",
+        "project.html": "work",
+        "design.html": "design",
+        "food-demo.html": "picknic",
+      };
+      // a few projects got shorter names
+      const renamed = {
+        "deer-population-monitoring": "deer-survey",
+        "accessible-food-customization": "picknic",
+        "web-server-client": "routing-lab",
+        "glorgos-microplastics-mine": "glorgo",
+        "qbert-engine-final": "qbert",
+        "race-against-thieves-up-the-river": "race-against-thieves",
+        "pacn-pamana": "pamana",
+        "pacn-pagkakaisa": "pagkakaisa",
+      };
+      const page = location.pathname.split("/").pop();
+      const asked = new URLSearchParams(location.search);
+      // old project links looked like project.html?project=glorgos-microplastics-mine
+      const project = page === "project.html" && (asked.get("project") || asked.get("slug"));
+      const goTo = project ? renamed[project] || project : pages[page] || "home";
+      location.replace("/#" + encodeURIComponent(goTo));
+    </script>
+  </head>
+  <body>
+    <p>This page moved. <a href="/">Go to my portfolio.</a></p>
+  </body>
+</html>

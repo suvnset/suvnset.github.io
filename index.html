@@ -2,100 +2,286 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <title>Joshua Guico</title>
+    <meta
+      name="claude:search"
+      content="Personal portfolio of Joshua Guico, a game developer, software engineer, designer and stage director. The header is a black-and-white street photo where he is in focus and the crowd stays blurred until you point at it. Visitors browse 19 projects with trailers and case studies, try small demos, and see endless photo collages, video montages, posters and photos. Also known as a creative technologist portfolio or showcase."
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Guico’s portfolio of software engineering, games, visual design, and cultural production." />
-    <meta name="theme-color" content="#171717" />
-    <title>Joshua Guico Portfolio</title>
-    <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=20261225-studio" />
-    <script src="data.js?v=20261225-copy" defer></script>
-    <script src="script.js?v=20261225-studio" defer></script>
+    <meta
+      name="description"
+      content="Joshua Guico makes games, software, graphics, and the occasional stage play. Case studies, playable demos and design work."
+    />
+    <meta property="og:title" content="Joshua Guico" />
+    <meta property="og:description" content="Games, software, graphics, and the occasional stage play." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="gu.ico?v=2" sizes="16x16 32x32 48x48 64x64 256x256" type="image/x-icon" />
+    <link rel="icon" href="logo/gu-tab.png?v=2" sizes="96x96" type="image/png" />
+    <link rel="apple-touch-icon" href="logo/gu-touch.png" />
+    <link rel="preload" href="f/heros-bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      as="image"
+      href="a/guico.webp"
+      imagesrcset="a/guico-m.webp 1440w, a/guico.webp 2880w"
+      imagesizes="max(100vw, 92vh)"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+    <script src="data.js" defer></script>
+    <script src="toys.js" defer></script>
+    <script src="app.js" defer></script>
   </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-  <body data-page="home">
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header" id="top">
-      <div class="site-header-inner section">
-        <a class="brand" href="index.html" aria-label="Guico home">Guico<span aria-hidden="true">.</span></a>
-        <nav class="nav" aria-label="Primary navigation">
-          <a href="index.html#featured">Work</a>
-          <a href="design.html">Design</a>
-          <a href="index.html#about">About</a>
-        </nav>
-        <a class="site-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
-      </div>
+    <!-- menubar -->
+    <header class="bar" id="bar">
+      <a class="me" href="#home" aria-label="Joshua Guico, home"
+        ><svg class="mark" viewBox="0 0 16 11" aria-hidden="true">
+          <path
+            d="M0 0h6v1h-6zM7 0h2v1h-2zM11 0h2v1h-2zM0 1h6v1h-6zM7 1h2v1h-2zM11 1h2v1h-2zM0 2h2v1h-2zM4 2h2v1h-2zM7 2h2v1h-2zM11 2h2v1h-2zM0 3h2v1h-2zM4 3h2v1h-2zM7 3h2v1h-2zM11 3h2v1h-2zM0 4h2v1h-2zM4 4h2v1h-2zM7 4h2v1h-2zM11 4h2v1h-2zM0 5h6v1h-6zM7 5h6v1h-6zM14 5h2v1h-2zM0 6h6v1h-6zM7 6h6v1h-6zM14 6h2v1h-2zM4 7h2v1h-2zM4 8h2v1h-2zM0 9h6v1h-6zM0 10h6v1h-6z"
+          />
+          <path
+            class="ext"
+            d="M17 -3h2v1h-2zM17 -2h2v1h-2zM17 0h2v1h-2zM17 1h2v1h-2zM17 2h2v1h-2zM17 3h2v1h-2zM17 4h2v1h-2zM17 5h2v1h-2zM17 6h2v1h-2z"
+          />
+          <path
+            class="ext"
+            d="M20 0h6v1h-6zM20 1h6v1h-6zM20 2h2v1h-2zM20 3h2v1h-2zM20 4h2v1h-2zM20 5h6v1h-6zM20 6h6v1h-6z"
+          />
+          <path
+            class="ext"
+            d="M27 0h6v1h-6zM27 1h6v1h-6zM27 2h2v1h-2zM31 2h2v1h-2zM27 3h2v1h-2zM31 3h2v1h-2zM27 4h2v1h-2zM31 4h2v1h-2zM27 5h6v1h-6zM27 6h6v1h-6z"
+          /></svg
+      ></a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#design">Design</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </header>
 
     <main id="main" tabindex="-1">
-      <section class="cover ink-spread" aria-labelledby="cover-heading">
-        <div class="section cover-stage">
-          <div class="cover-collage" aria-hidden="true">
-            <img class="cover-silhouettes" src="assets/editorial/sonder-pedestrians.webp" alt="" width="1536" height="1024" fetchpriority="high" decoding="async" />
-            <img class="cover-art" src="assets/editorial/cover-collage.webp" alt="" width="1774" height="887" decoding="async" />
+      <!-- home page -->
+      <div id="home" data-page>
+        <section class="hero" id="hero" aria-labelledby="name">
+          <span id="topzone" aria-hidden="true"></span>
+          <div class="scene" aria-hidden="true">
+            <img src="a/crowd-soft.webp" alt="" width="1200" height="1307" />
+            <div class="lens" id="lens">
+              <img
+                src="a/crowd.webp"
+                srcset="a/crowd-m.webp 1440w, a/crowd.webp 2880w"
+                sizes="max(100vw, 92vh)"
+                alt=""
+                width="2880"
+                height="3137"
+                decoding="async"
+                fetchpriority="low"
+              />
+            </div>
           </div>
-          <h1 class="cover-title" id="cover-heading" aria-label="Portfolio">
-            <span class="cover-title-start" aria-hidden="true">po<span class="cover-letter-join">rtf</span>o</span><span class="cover-title-end" aria-hidden="true">lio.</span>
-          </h1>
-        </div>
-        <div class="section cover-bottom">
-          <p>Hello World! I’m Guico! I'm a developer, designer, and a nerd at heart :)</p>
-          <div class="cover-actions">
-            <a class="cover-link" href="#featured">Selected work <span aria-hidden="true">↓</span></a>
-            <a class="text-link" href="design.html#design-group-photography">Photography <span aria-hidden="true">↗</span></a>
+          <h1 id="name">Joshua <br />Guico</h1>
+          <img
+            class="cut"
+            src="a/guico.webp"
+            srcset="a/guico-m.webp 1440w, a/guico.webp 2880w"
+            sizes="max(100vw, 92vh)"
+            width="2880"
+            height="3137"
+            alt="Guico from behind in a white shirt and black beanie, the only person in focus, facing a crowd with umbrellas at a crosswalk."
+          />
+          <div class="veil" aria-hidden="true"></div>
+          <div class="intro">
+            <p>
+              I make games, software, graphics and stage plays. I studied games at USC and I’m doing my
+              master’s in computer science at Cal State LA.
+            </p>
           </div>
-        </div>
-      </section>
+        </section>
+        <h2 class="vh">Selected work</h2>
+        <div id="pieces"></div>
+        <section class="more" aria-labelledby="moreh">
+          <h2 id="moreh"><a href="#work">All projects</a></h2>
+          <div>
+            <p class="lead">
+              Unity and C++ games, paper board games, robot simulations, web apps, and the shows I’ve worked
+              on with USC’s Filipino American community.
+            </p>
+            <p>Each one covers what I did, what my team did and what I’d take into the next one.</p>
+            <ul id="kindlinks"></ul>
+          </div>
+        </section>
+      </div>
 
-      <section class="featured ink-spread" id="featured" aria-labelledby="featured-title">
-        <div class="section">
-          <div class="section-heading">
-            <h2 id="featured-title">Selected work</h2>
-          </div>
-          <div class="feature-reader" data-render-featured></div>
-          <noscript><p><a class="text-link" href="software.html">Software</a> · <a class="text-link" href="games.html">Games</a> · <a class="text-link" href="design.html">Design</a> · <a class="text-link" href="production.html">Production</a></p></noscript>
+      <!-- work page -->
+      <div id="work" class="page" data-page hidden>
+        <h1 class="focus" tabindex="-1" data-focus>Work</h1>
+        <p class="lead">Games, software and stage productions from 2023 to now.</p>
+        <div class="chips" id="filters" role="group" aria-label="Filter projects"></div>
+        <p class="vh" id="count" role="status"></p>
+        <div class="list">
+          <ul class="rows" id="rows"></ul>
+          <div class="peek" aria-hidden="true"><div class="shot" id="peek"></div></div>
         </div>
-      </section>
+        <details class="fold">
+          <summary>Smaller builds</summary>
+          <ul class="labs" id="labs"></ul>
+        </details>
+        <section class="commits" aria-labelledby="gith">
+          <h2 id="gith">A year of commits</h2>
+          <canvas id="cal" role="img"></canvas>
+        </section>
+      </div>
 
-      <section class="work-index" id="work-index" aria-labelledby="archive-title">
-        <div class="section">
-          <div class="section-heading">
-            <h2 id="archive-title">Work index</h2>
-          </div>
-          <div class="work-lists" id="work-results" data-render-project-index></div>
+      <!-- design page -->
+      <div id="design" class="page" data-page hidden>
+        <h1 class="focus" tabindex="-1" data-focus>Design</h1>
+        <p class="lead">Collages, video montages, posters, esports graphics and photography.</p>
+        <div class="chips jump" role="group" aria-label="Jump to a section">
+          <button type="button" data-to="collages">Collages</button
+          ><button type="button" data-to="montage">Montages</button
+          ><button type="button" data-to="graphics">Graphics and photos</button>
         </div>
-      </section>
+        <h2 id="collages" tabindex="-1">Collages</h2>
+        <div id="strips"></div>
+        <h2 id="montage" tabindex="-1">Montages</h2>
+        <p class="note">
+          Two videos I edited for Troy Philippines, USC’s only Filipino student organization: a send-off for the
+          2026 seniors (in collaboration with Rosalyn Amezquita), and the recap we used to open PACF 2026 performer applications.
+        </p>
+        <div id="montages"></div>
+        <h2 id="graphics" tabindex="-1">Graphics and photos</h2>
+        <div class="chips" id="kinds" role="group" aria-label="Filter design work"></div>
+        <div class="grid" id="grid"></div>
+      </div>
 
-      <section class="about section" id="about" aria-labelledby="about-title">
-        <figure class="about-portrait">
-          <img src="assets/site-covers/index.jpg" alt="Guico standing near the Tommy Trojan statue in graduation regalia." width="1200" height="1800" loading="lazy" decoding="async" />
-          <figcaption>At USC after graduation</figcaption>
-        </figure>
-        <div class="about-copy">
-          <h2 id="about-title">About Me</h2>
-          <p>Hello, world! I’m Joshua Guico! I'm a developer, designer, and a nerd at heart :)</p>
-          <p>I’m currently pursuing a M.S. in Computer Science at Cal State LA after graduating from USC with a B.S. in Computer Science (Games). Along the way, I’ve programmed video games, built web apps, designed for esports, and helped bring Filipino cultural productions to the stage.</p>
-          <p></p>
-          <div class="resume-links">
-            <a class="button" href="assets/resumes/Joshua_Guico_SWE_Resume.pdf">Software resume (PDF) <span aria-hidden="true">↗</span></a>
-            <a class="button" href="assets/resumes/Joshua_Guico_Games_Resume.pdf">Games resume (PDF) <span aria-hidden="true">↗</span></a>
+      <!-- about page -->
+      <div id="about" class="page" data-page hidden>
+        <div class="about">
+          <img
+            src="a/guico-portrait.webp"
+            srcset="a/guico-portrait-m.webp 1000w, a/guico-portrait.webp 1536w"
+            sizes="(max-width: 900px) 92vw, 42vw"
+            loading="lazy"
+            decoding="async"
+            width="1536"
+            height="2048"
+            alt="Guico in glasses, a black beanie, a striped shirt and a plaid tie, arms crossed, looking up in front of a white curtain."
+          />
+          <div class="bio">
+            <h1 class="focus" tabindex="-1" data-focus>About</h1>
+            <p class="lead">
+              I’m a game developer and software engineer in Los Angeles, doing my master’s in computer science at
+              Cal State LA.
+            </p>
+            <p>
+              I’ve always loved video games and technology, but I’d been set on law school since middle school and
+              came into USC as pre-law. On the road trip to drop me off, my brother, who had been stationed in
+              Okinawa, told me to pursue my <i lang="ja-Latn">ikigai</i>, my reason for being. I made the swap and
+              haven’t looked back since.
+            </p>
+            <p>
+              At USC I led QA on <a href="#glorgo">Glorgo’s Microplastics Mine</a> and built the Discord bot that
+              tracked its bugs. After a year of handwritten playtest notes, I started building
+              <a href="#playtestiq">PlaytestIQ</a>.
+            </p>
+            <p>
+              I’m Filipino American, grew up in a military family and have co-directed three shows with Troy
+              Philippines. I still don’t speak Tagalog. Outside of work it’s mostly video games, manga, Marvel and
+              board games.
+            </p>
+            <p>
+              I’m open to internships and full-time roles in game development, software engineering and product
+              management.
+            </p>
+            <p class="btns">
+              <a class="btn" href="assets/resumes/Joshua_Guico_Resume.pdf" target="_blank" rel="noopener">Resume</a
+              ><a class="btn" href="mailto:jshguico@gmail.com">Email me</a>
+            </p>
           </div>
         </div>
-      </section>
+
+        <div class="folds">
+          <details class="fold">
+            <summary>Where I’ve worked</summary>
+            <ul class="jobs" id="jobs"></ul>
+          </details>
+          <details class="fold">
+            <summary>What I’ve helped run</summary>
+            <ul class="jobs" id="orgs"></ul>
+          </details>
+          <details class="fold">
+            <summary>What I work with</summary>
+            <dl class="skills" id="skills"></dl>
+          </details>
+          <details class="fold">
+            <summary>Where I’ve studied</summary>
+            <ul class="jobs">
+              <li>
+                <span>August 2026 – May 2028</span>
+                <div>
+                  <b>California State University, Los Angeles</b>
+                  <p>M.S. Computer Science</p>
+                </div>
+              </li>
+              <li>
+                <span>August 2022 – May 2026</span>
+                <div>
+                  <b>University of Southern California</b>
+                  <p>B.S. Computer Science (Games)</p>
+                </div>
+              </li>
+            </ul>
+          </details>
+        </div>
+      </div>
+
+      <div id="view" data-page hidden></div>
     </main>
 
-    <footer class="site-footer" id="contact" aria-labelledby="contact-title">
-      <div class="section">
-        <div class="footer-main">
-          <h2 id="contact-title">Let’s chat!</h2>
-          <div class="contact-links">
-            <a href="mailto:jshguico@gmail.com">Email<span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/suvnset">GitHub<span aria-hidden="true">↗</span></a>
-            <a href="https://www.linkedin.com/in/joshuaguico">LinkedIn<span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
+    <!-- contact -->
+    <footer class="foot" id="contact" aria-labelledby="conh">
+      <div class="wait" aria-hidden="true">
+        <img
+          src="a/platform.webp"
+          srcset="a/platform-m.webp 1440w, a/platform.webp 2291w"
+          sizes="100vw"
+          decoding="async"
+          alt=""
+          width="2291"
+          height="1535"
+          loading="lazy"
+        />
+      </div>
+      <div class="wrap">
+        <h2 id="conh">Contact</h2>
+        <p class="mail"><a href="mailto:jshguico@gmail.com">jshguico@gmail.com</a></p>
+        <ul class="soc">
+          <li><a href="https://www.linkedin.com/in/joshua-guico">LinkedIn</a></li>
+          <li><a href="https://github.com/suvnset">GitHub</a></li>
+        </ul>
       </div>
     </footer>
 
+    <dialog id="box" aria-label="Image viewer">
+      <div class="boxbar">
+        <p id="boxcap"></p>
+        <button type="button" id="boxprev">Previous</button><button type="button" id="boxnext">Next</button
+        ><button type="button" id="boxclose">Close</button>
+      </div>
+      <div class="boximg" id="boximg" tabindex="-1"></div>
+    </dialog>
+
+    <noscript
+      ><p class="nos">
+        This site draws its case studies with JavaScript. Without it, the best places to look are
+        <a href="https://github.com/suvnset">my GitHub</a> and
+        <a href="assets/resumes/Joshua_Guico_Resume.pdf">my resume</a>.
+      </p></noscript
+    >
   </body>
 </html>
